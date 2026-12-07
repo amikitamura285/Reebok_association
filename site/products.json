@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:00:48.425Z",
+  "updatedAt": "2026-12-07T01:09:24.903Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -4051,79 +4051,6 @@
       ]
     },
     {
-      "name": "レーサー ブラ / LUX RACER BRA - CB（ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20634_1_l.jpg",
-      "productNumber": "RE1759EW20634",
-      "brandItemNumber": "WI079 HS4764 色 ブラック（HS4764）",
-      "season": "2023年 春夏",
-      "brandItemFirstDigit": "0",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20634/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX RACER BRA CB",
-      "relatedNames": []
-    },
-    {
-      "name": "レーサー ブラ / LUX RACER BRA - CB（スティーリーブルー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20635_1_l.jpg",
-      "productNumber": "RE1759EW20635",
-      "brandItemNumber": "WI079 HS4763 色 スティーリーブルー（HS4763）",
-      "season": "2023年 春夏",
-      "brandItemFirstDigit": "0",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20635/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX RACER BRA CB",
-      "relatedNames": [
-        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （スティーリーブルー）"
-      ]
-    },
-    {
-      "name": "レーサー ブラ / LUX RACER BRA - CB（タープ）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20636_1_l.jpg",
-      "productNumber": "RE1759EW20636",
-      "brandItemNumber": "WI079 HS7790 色 タープ（HS7790）",
-      "season": "2023年 春夏",
-      "brandItemFirstDigit": "0",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20636/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX RACER BRA CB",
-      "relatedNames": [
-        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （タープ）"
-      ]
-    },
-    {
-      "name": "ストラップ スポーツブラ / Lux Strappy Bra AOP（ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20784_1_l.jpg",
-      "productNumber": "RE1759EW20784",
-      "brandItemNumber": "TB475 HS7793 色 ブラック（HS7793）",
-      "season": "2023年 春夏",
-      "brandItemFirstDigit": "4",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20784/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX STRAPPY BRA AOP",
-      "relatedNames": [
-        "ラックス ボールド タイツ / Lux Bold Tight - AOP （ブラック）"
-      ]
-    },
-    {
-      "name": "ストラップ スポーツブラ / Lux Strappy Bra AOP（ピュアグレー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20785_1_l.jpg",
-      "productNumber": "RE1759EW20785",
-      "brandItemNumber": "TB475 HS4769 色 ピュアグレー（HS4769）",
-      "season": "2023年 春夏",
-      "brandItemFirstDigit": "4",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20785/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX STRAPPY BRA AOP",
-      "relatedNames": [
-        "ラックス ボールド タイツ / Lux Bold Tight - AOP （ピュアグレー）"
-      ]
-    },
-    {
       "name": "ラックス タイツ / LUX TIGHT（ピーチファズ）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW21129_1_l.jpg",
       "productNumber": "RE1759EW21129",
@@ -5686,51 +5613,6 @@
       "englishKey": "ID ID TRAIN PRINTED SPORTS BRA",
       "relatedNames": [
         "ID トレイン タイト レギンス / ID Train AOP Tight Legging （ブラック）"
-      ]
-    },
-    {
-      "name": "ラックス レーサー パデッド ブラ カラーブロックド / LUX RACER PADDED BRA COLORBLOCKED （セドナローズ）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33473_1_l.jpg",
-      "productNumber": "RE1759EW33473",
-      "brandItemNumber": "110781 100035442 色 セドナローズ（100035442）",
-      "season": "2023年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33473/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX RACER PADDED BRA COLORBLOCKED",
-      "relatedNames": [
-        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （セドナローズ）"
-      ]
-    },
-    {
-      "name": "ラックス レーサー パデッド ブラ カラーブロックド / LUX RACER PADDED BRA COLORBLOCKED （ブラウン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33474_1_l.jpg",
-      "productNumber": "RE1759EW33474",
-      "brandItemNumber": "110781 100035439 色 ブラウン（100035439）",
-      "season": "2023年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33474/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX RACER PADDED BRA COLORBLOCKED",
-      "relatedNames": [
-        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （グラウト）"
-      ]
-    },
-    {
-      "name": "ラックス レーサー パデッド ブラ カラーブロックド / LUX RACER PADDED BRA COLORBLOCKED （ブラック／ベクターブルー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33475_1_l.jpg",
-      "productNumber": "RE1759EW33475",
-      "brandItemNumber": "110781 100035437 色 ブラック／ベクターブルー（100035437）",
-      "season": "2023年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33475/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX RACER PADDED BRA COLORBLOCKED",
-      "relatedNames": [
-        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （ブラック）"
       ]
     },
     {
@@ -23835,468 +23717,15 @@
   ],
   "groups": [
     {
-      "englishKey": "INSTAPUMP FURY 94",
-      "main": {
-        "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ブルー/イエロー）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU044263_1_l.jpg",
-        "productNumber": "RE1759BU044263",
-        "brandItemNumber": "178344 100288624 色 ブルー/イエロー（100288624）",
-        "season": "2026年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU044263/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "INSTAPUMP FURY 94",
-        "relatedNames": [
-          "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （パープル）"
-        ]
-      },
-      "related": [
-        {
-          "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU40257_1_l.jpg",
-          "productNumber": "RE1759BU40257",
-          "brandItemNumber": "120737 100211659 色 ブラック（100211659）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU40257/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "INSTAPUMP FURY 94",
-          "relatedNames": []
-        },
-        {
-          "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU40258_1_l.jpg",
-          "productNumber": "RE1759BU40258",
-          "brandItemNumber": "120737 100211658 色 ホワイト（100211658）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU40258/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "INSTAPUMP FURY 94",
-          "relatedNames": [
-            "ショーツ / RBK.B FT SHORT （ブラック）",
-            "インターナショナル グラフィック Tシャツ / INTERNATIONAL GRAPHIC TEE （グリーン）"
-          ]
-        },
-        {
-          "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU40259_1_l.jpg",
-          "productNumber": "RE1759BU40259",
-          "brandItemNumber": "120737 100211657 色 ブラック（100211657）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU40259/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "INSTAPUMP FURY 94",
-          "relatedNames": []
-        },
-        {
-          "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （チョーク）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU40260_1_l.jpg",
-          "productNumber": "RE1759BU40260",
-          "brandItemNumber": "120737 100211660 色 チョーク（100211660）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU40260/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "INSTAPUMP FURY 94",
-          "relatedNames": []
-        },
-        {
-          "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ネイビー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU042303_1_l.jpg",
-          "productNumber": "RE1759BU042303",
-          "brandItemNumber": "120737 100275435 色 ネイビー（100275435）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU042303/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "INSTAPUMP FURY 94",
-          "relatedNames": [
-            "クラブ グラフィック Tシャツ / CLUB GRAPHIC TEE （グレー）"
-          ]
-        },
-        {
-          "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （フットウェアホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU044254_1_l.jpg",
-          "productNumber": "RE1759BU044254",
-          "brandItemNumber": "178345 100288625 色 フットウェアホワイト（100288625）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU044254/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "INSTAPUMP FURY 94",
-          "relatedNames": []
-        },
-        {
-          "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU044255_1_l.jpg",
-          "productNumber": "RE1759BU044255",
-          "brandItemNumber": "178345 100288626 色 ブラック（100288626）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU044255/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "INSTAPUMP FURY 94",
-          "relatedNames": []
-        },
-        {
-          "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ブラウン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU044360_1_l.jpg",
-          "productNumber": "RE1759BU044360",
-          "brandItemNumber": "178353 100288640 色 ブラウン（100288640）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU044360/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "INSTAPUMP FURY 94",
-          "relatedNames": []
-        },
-        {
-          "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （グレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU044361_1_l.jpg",
-          "productNumber": "RE1759BU044361",
-          "brandItemNumber": "178350 100288636 色 グレー（100288636）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU044361/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "INSTAPUMP FURY 94",
-          "relatedNames": []
-        },
-        {
-          "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （パープル）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU044250_1_l.jpg",
-          "productNumber": "RE1759BU044250",
-          "brandItemNumber": "178342 100288623 色 パープル（100288623）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU044250/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "INSTAPUMP FURY 94",
-          "relatedNames": [
-            "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ブルー/イエロー）"
-          ]
-        }
-      ]
-    },
-    {
-      "englishKey": "FORTE LOUNGER",
-      "main": {
-        "name": "フォルテ ラウンジャー / FORTE LOUNGER （ブルー）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU042702_1_l.jpg",
-        "productNumber": "RE1759BU042702",
-        "brandItemNumber": "172043 100277619 色 ブルー（100277619）",
-        "season": "2026年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU042702/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "FORTE LOUNGER",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "フォルテ ラウンジャー / FORTE LOUNGER （チョーク）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042646_1_l.jpg",
-          "productNumber": "RE1759BW042646",
-          "brandItemNumber": "163555 100264438 色 チョーク（100264438）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042646/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FORTE LOUNGER",
-          "relatedNames": []
-        },
-        {
-          "name": "フォルテ ラウンジャー / FORTE LOUNGER （グレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042647_1_l.jpg",
-          "productNumber": "RE1759BW042647",
-          "brandItemNumber": "163555 100264439 色 グレー（100264439）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042647/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FORTE LOUNGER",
-          "relatedNames": []
-        },
-        {
-          "name": "フォルテ ラウンジャー / FORTE LOUNGER （ネイビー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU042653_1_l.jpg",
-          "productNumber": "RE1759BU042653",
-          "brandItemNumber": "163553 100277618 色 ネイビー（100277618）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU042653/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FORTE LOUNGER",
-          "relatedNames": []
-        },
-        {
-          "name": "フォルテ ラウンジャー / FORTE LOUNGER （レッド）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU042655_1_l.jpg",
-          "productNumber": "RE1759BU042655",
-          "brandItemNumber": "163553 100264434 色 レッド（100264434）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU042655/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FORTE LOUNGER",
-          "relatedNames": []
-        },
-        {
-          "name": "フォルテ ラウンジャー / FORTE LOUNGER （グリーン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU042656_1_l.jpg",
-          "productNumber": "RE1759BU042656",
-          "brandItemNumber": "163553 100264435 色 グリーン（100264435）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU042656/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FORTE LOUNGER",
-          "relatedNames": []
-        },
-        {
-          "name": "フォルテ ラウンジャー / FORTE LOUNGER （ネイビー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU042696_1_l.jpg",
-          "productNumber": "RE1759BU042696",
-          "brandItemNumber": "172043 100277624 色 ネイビー（100277624）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU042696/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FORTE LOUNGER",
-          "relatedNames": []
-        },
-        {
-          "name": "フォルテ ラウンジャー / FORTE LOUNGER （ホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU042697_1_l.jpg",
-          "productNumber": "RE1759BU042697",
-          "brandItemNumber": "172043 100277625 色 ホワイト（100277625）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU042697/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FORTE LOUNGER",
-          "relatedNames": []
-        },
-        {
-          "name": "フォルテ ラウンジャー / FORTE LOUNGER （バーガンディー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU042699_1_l.jpg",
-          "productNumber": "RE1759BU042699",
-          "brandItemNumber": "172043 100277621 色 バーガンディー（100277621）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU042699/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FORTE LOUNGER",
-          "relatedNames": []
-        },
-        {
-          "name": "フォルテ ラウンジャー / FORTE LOUNGER （グリーン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU042700_1_l.jpg",
-          "productNumber": "RE1759BU042700",
-          "brandItemNumber": "172043 100277622 色 グリーン（100277622）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU042700/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FORTE LOUNGER",
-          "relatedNames": []
-        },
-        {
-          "name": "フォルテ ラウンジャー / FORTE LOUNGER （グレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU042701_1_l.jpg",
-          "productNumber": "RE1759BU042701",
-          "brandItemNumber": "172043 100277623 色 グレー（100277623）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU042701/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FORTE LOUNGER",
-          "relatedNames": []
-        },
-        {
-          "name": "フォルテ ラウンジャー / FORTE LOUNGER （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042706_1_l.jpg",
-          "productNumber": "RE1759BW042706",
-          "brandItemNumber": "172046 100277628 色 ブラック（100277628）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042706/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FORTE LOUNGER",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "ZIG FUTAURA SA",
-      "main": {
-        "name": "ジグ フタウラ / ZIG FUTAURA SA （ブラック/ホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042958_1_l.jpg",
-        "productNumber": "RE1759BM042958",
-        "brandItemNumber": "168986 100276216 色 ブラック/ホワイト（100276216）",
-        "season": "2026年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042958/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "ZIG FUTAURA SA",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "ジグ フタウラ / ZIG FUTAURA SA （ブルー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042929_1_l.jpg",
-          "productNumber": "RE1759BW042929",
-          "brandItemNumber": "169005 100276257 色 ブルー（100276257）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042929/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "ZIG FUTAURA SA",
-          "relatedNames": []
-        },
-        {
-          "name": "ジグ フタウラ / ZIG FUTAURA SA （チョーク）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042930_1_l.jpg",
-          "productNumber": "RE1759BW042930",
-          "brandItemNumber": "169005 100274210 色 チョーク（100274210）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042930/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "ZIG FUTAURA SA",
-          "relatedNames": []
-        },
-        {
-          "name": "ジグ フタウラ / ZIG FUTAURA SA （ブラック/ピンク）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042931_1_l.jpg",
-          "productNumber": "RE1759BW042931",
-          "brandItemNumber": "169005 100276251 色 ブラック/ピンク（100276251）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042931/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "ZIG FUTAURA SA",
-          "relatedNames": []
-        },
-        {
-          "name": "ジグ フタウラ / ZIG FUTAURA SA （ホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042932_1_l.jpg",
-          "productNumber": "RE1759BW042932",
-          "brandItemNumber": "169005 100276252 色 ホワイト（100276252）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042932/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "ZIG FUTAURA SA",
-          "relatedNames": []
-        },
-        {
-          "name": "ジグ フタウラ / ZIG FUTAURA SA （ブラック/ホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042933_1_l.jpg",
-          "productNumber": "RE1759BW042933",
-          "brandItemNumber": "169005 100276249 色 ブラック/ホワイト（100276249）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042933/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "ZIG FUTAURA SA",
-          "relatedNames": []
-        },
-        {
-          "name": "ジグ フタウラ / ZIG FUTAURA SA （グレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042953_1_l.jpg",
-          "productNumber": "RE1759BM042953",
-          "brandItemNumber": "168986 100274207 色 グレー（100274207）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042953/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "ZIG FUTAURA SA",
-          "relatedNames": []
-        },
-        {
-          "name": "ジグ フタウラ / ZIG FUTAURA SA （ネイビー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042954_1_l.jpg",
-          "productNumber": "RE1759BM042954",
-          "brandItemNumber": "168986 100276220 色 ネイビー（100276220）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042954/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "ZIG FUTAURA SA",
-          "relatedNames": []
-        },
-        {
-          "name": "ジグ フタウラ / ZIG FUTAURA SA （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042956_1_l.jpg",
-          "productNumber": "RE1759BM042956",
-          "brandItemNumber": "168986 100274205 色 ブラック（100274205）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042956/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "ZIG FUTAURA SA",
-          "relatedNames": []
-        },
-        {
-          "name": "ジグ フタウラ / ZIG FUTAURA SA （ホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042957_1_l.jpg",
-          "productNumber": "RE1759BM042957",
-          "brandItemNumber": "168986 100276217 色 ホワイト（100276217）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042957/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "ZIG FUTAURA SA",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
       "englishKey": "X T DRAGON QUEST X VINTAGE TEE",
       "main": {
-        "name": "ドラゴンクエスト Ⅴ x ヴィンテージTシャツ / DRAGON QUEST Ⅴ x VINTAGE TEE （ブラック/パープル）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU043473_1_l.jpg",
-        "productNumber": "RE1759EU043473",
-        "brandItemNumber": "RB00161 R00219 色 Ⅴ/ブラックパープル（R00219）",
+        "name": "ドラゴンクエスト Ⅳ x ヴィンテージTシャツ / DRAGON QUEST Ⅳ x VINTAGE TEE （ブラック/グリーン）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU043474_1_l.jpg",
+        "productNumber": "RE1759EU043474",
+        "brandItemNumber": "RB00161 R00218 色 Ⅳ/ブラックグリーン（R00218）",
         "season": "2026年 秋冬",
         "brandItemFirstDigit": "0",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU043473/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU043474/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "X T DRAGON QUEST X VINTAGE TEE",
@@ -24427,13 +23856,13 @@
           ]
         },
         {
-          "name": "ドラゴンクエスト Ⅳ x ヴィンテージTシャツ / DRAGON QUEST Ⅳ x VINTAGE TEE （ブラック/グリーン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU043474_1_l.jpg",
-          "productNumber": "RE1759EU043474",
-          "brandItemNumber": "RB00161 R00218 色 Ⅳ/ブラックグリーン（R00218）",
+          "name": "ドラゴンクエスト Ⅴ x ヴィンテージTシャツ / DRAGON QUEST Ⅴ x VINTAGE TEE （ブラック/パープル）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU043473_1_l.jpg",
+          "productNumber": "RE1759EU043473",
+          "brandItemNumber": "RB00161 R00219 色 Ⅴ/ブラックパープル（R00219）",
           "season": "2026年 秋冬",
           "brandItemFirstDigit": "0",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU043474/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU043473/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "X T DRAGON QUEST X VINTAGE TEE",
@@ -24465,13 +23894,13 @@
     {
       "englishKey": "NPC INSIGNIA",
       "main": {
-        "name": "エヌピーシー インシグニア / NPC INSIGNIA （ホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043483_1_l.jpg",
-        "productNumber": "RE1759BU043483",
-        "brandItemNumber": "174186 100283272 色 ホワイト（100283272）",
+        "name": "エヌピーシー インシグニア / NPC INSIGNIA （フットウェアホワイト）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043484_1_l.jpg",
+        "productNumber": "RE1759BU043484",
+        "brandItemNumber": "174186 100284717 色 フットウェアホワイト（100284717）",
         "season": "2026年 秋冬",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043483/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043484/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "NPC INSIGNIA",
@@ -24492,13 +23921,13 @@
           "relatedNames": []
         },
         {
-          "name": "エヌピーシー インシグニア / NPC INSIGNIA （フットウェアホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043484_1_l.jpg",
-          "productNumber": "RE1759BU043484",
-          "brandItemNumber": "174186 100284717 色 フットウェアホワイト（100284717）",
+          "name": "エヌピーシー インシグニア / NPC INSIGNIA （ホワイト）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043483_1_l.jpg",
+          "productNumber": "RE1759BU043483",
+          "brandItemNumber": "174186 100283272 色 ホワイト（100283272）",
           "season": "2026年 秋冬",
           "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043484/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043483/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "NPC INSIGNIA",
@@ -24507,7 +23936,7 @@
       ]
     }
   ],
-  "newCount": 5,
+  "newCount": 2,
   "displayedMainProductNumbers": [
     "RE1759BC14839",
     "RE1759BC15740",
@@ -26040,7 +25469,9 @@
     "RE1759BU042702",
     "RE1759BM042958",
     "RE1759EU043473",
-    "RE1759BU043483"
+    "RE1759BU043483",
+    "RE1759EU043474",
+    "RE1759BU043484"
   ],
-  "scanned": 2081
+  "scanned": 2079
 }

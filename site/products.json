@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:09:24.903Z",
+  "updatedAt": "2026-12-08T06:36:13.750Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -3791,9 +3791,9 @@
     },
     {
       "globalSlug": "npc-insignia-trainers",
-      "englishKey": "NPC INSIGNIA",
+      "englishKey": "REEBOK X HED MAYNER NPC INSIGNIA",
       "main": {
-        "name": "エヌピーシー インシグニア / NPC INSIGNIA （ホワイト）",
+        "name": "エヌピーシー インシグニア / Reebok x Hed Mayner NPC INSIGNIA （ホワイト）",
         "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043482_1_l.jpg",
         "productNumber": "RE1759BU043482",
         "brandItemNumber": "174186 100288745 色 ホワイト（100288745）",
@@ -3802,13 +3802,13 @@
         "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043482/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
-        "englishKey": "NPC INSIGNIA",
+        "englishKey": "REEBOK X HED MAYNER NPC INSIGNIA",
         "globalUrl": "https://www.reebok.eu/en-lt/products/npc-insignia-trainers-100288745-288745",
         "globalSlug": "npc-insignia-trainers"
       },
       "related": [
         {
-          "name": "エヌピーシー インシグニア / NPC INSIGNIA （ホワイト）",
+          "name": "エヌピーシー インシグニア / Reebok x Hed Mayner NPC INSIGNIA （ホワイト）",
           "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043483_1_l.jpg",
           "productNumber": "RE1759BU043483",
           "brandItemNumber": "174186 100283272 色 ホワイト（100283272）",
@@ -3817,12 +3817,12 @@
           "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043483/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
-          "englishKey": "NPC INSIGNIA",
+          "englishKey": "REEBOK X HED MAYNER NPC INSIGNIA",
           "globalUrl": "https://www.reebok.eu/en-lt/products/npc-insignia-trainers-100283272-283272",
           "globalSlug": "npc-insignia-trainers"
         },
         {
-          "name": "エヌピーシー インシグニア / NPC INSIGNIA （フットウェアホワイト）",
+          "name": "エヌピーシー インシグニア / Reebok x Hed Mayner NPC INSIGNIA （フットウェアホワイト）",
           "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043484_1_l.jpg",
           "productNumber": "RE1759BU043484",
           "brandItemNumber": "174186 100284717 色 フットウェアホワイト（100284717）",
@@ -3831,7 +3831,7 @@
           "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043484/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
-          "englishKey": "NPC INSIGNIA",
+          "englishKey": "REEBOK X HED MAYNER NPC INSIGNIA",
           "globalUrl": "https://www.reebok.eu/en-lt/products/npc-insignia-trainers-100284717-284717",
           "globalSlug": "npc-insignia-trainers"
         }
@@ -3839,7 +3839,7 @@
     }
   ],
   "codeGroups": [],
-  "globalScanned": 1705,
+  "globalScanned": 1706,
   "products": [
     {
       "name": "クラシックレザー / CLASSIC LEATHER （フットウェアホワイト）",
@@ -4048,6 +4048,105 @@
         "インスタ ポンプフューリー サンダル ジップ / INSTAPUMP FURY SANDAL ZIP （ブラックホワイト）",
         "インスタ ポンプフューリー サンダル ジップ / INSTAPUMP FURY SANDAL ZIP （ムーンストーン）",
         "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （チョーク）"
+      ]
+    },
+    {
+      "name": "ドリームブレンド フルジップ フーディー / DreamBlend FZ Hoodie（ピュアグレー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM20111_1_l.jpg",
+      "productNumber": "RE1759EM20111",
+      "brandItemNumber": "100615 H49870 色 ピュアグレー（H49870）",
+      "season": "2023年 春夏",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM20111/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "DREAMBLEND FZ HOODIE",
+      "relatedNames": []
+    },
+    {
+      "name": "ドリームブレンド フルジップ フーディー / DreamBlend FZ Hoodie（スティーリーブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM20113_1_l.jpg",
+      "productNumber": "RE1759EM20113",
+      "brandItemNumber": "100615 H49869 色 スティーリーブルー（H49869）",
+      "season": "2023年 春夏",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM20113/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "DREAMBLEND FZ HOODIE",
+      "relatedNames": []
+    },
+    {
+      "name": "レーサー ブラ / LUX RACER BRA - CB（ブラック）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20634_1_l.jpg",
+      "productNumber": "RE1759EW20634",
+      "brandItemNumber": "WI079 HS4764 色 ブラック（HS4764）",
+      "season": "2023年 春夏",
+      "brandItemFirstDigit": "0",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20634/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX RACER BRA CB",
+      "relatedNames": []
+    },
+    {
+      "name": "レーサー ブラ / LUX RACER BRA - CB（スティーリーブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20635_1_l.jpg",
+      "productNumber": "RE1759EW20635",
+      "brandItemNumber": "WI079 HS4763 色 スティーリーブルー（HS4763）",
+      "season": "2023年 春夏",
+      "brandItemFirstDigit": "0",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20635/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX RACER BRA CB",
+      "relatedNames": [
+        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （スティーリーブルー）"
+      ]
+    },
+    {
+      "name": "レーサー ブラ / LUX RACER BRA - CB（タープ）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20636_1_l.jpg",
+      "productNumber": "RE1759EW20636",
+      "brandItemNumber": "WI079 HS7790 色 タープ（HS7790）",
+      "season": "2023年 春夏",
+      "brandItemFirstDigit": "0",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20636/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX RACER BRA CB",
+      "relatedNames": [
+        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （タープ）"
+      ]
+    },
+    {
+      "name": "ストラップ スポーツブラ / Lux Strappy Bra AOP（ブラック）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20784_1_l.jpg",
+      "productNumber": "RE1759EW20784",
+      "brandItemNumber": "TB475 HS7793 色 ブラック（HS7793）",
+      "season": "2023年 春夏",
+      "brandItemFirstDigit": "4",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20784/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX STRAPPY BRA AOP",
+      "relatedNames": [
+        "ラックス ボールド タイツ / Lux Bold Tight - AOP （ブラック）"
+      ]
+    },
+    {
+      "name": "ストラップ スポーツブラ / Lux Strappy Bra AOP（ピュアグレー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20785_1_l.jpg",
+      "productNumber": "RE1759EW20785",
+      "brandItemNumber": "TB475 HS4769 色 ピュアグレー（HS4769）",
+      "season": "2023年 春夏",
+      "brandItemFirstDigit": "4",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20785/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX STRAPPY BRA AOP",
+      "relatedNames": [
+        "ラックス ボールド タイツ / Lux Bold Tight - AOP （ピュアグレー）"
       ]
     },
     {
@@ -5613,6 +5712,51 @@
       "englishKey": "ID ID TRAIN PRINTED SPORTS BRA",
       "relatedNames": [
         "ID トレイン タイト レギンス / ID Train AOP Tight Legging （ブラック）"
+      ]
+    },
+    {
+      "name": "ラックス レーサー パデッド ブラ カラーブロックド / LUX RACER PADDED BRA COLORBLOCKED （セドナローズ）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33473_1_l.jpg",
+      "productNumber": "RE1759EW33473",
+      "brandItemNumber": "110781 100035442 色 セドナローズ（100035442）",
+      "season": "2023年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33473/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX RACER PADDED BRA COLORBLOCKED",
+      "relatedNames": [
+        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （セドナローズ）"
+      ]
+    },
+    {
+      "name": "ラックス レーサー パデッド ブラ カラーブロックド / LUX RACER PADDED BRA COLORBLOCKED （ブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33474_1_l.jpg",
+      "productNumber": "RE1759EW33474",
+      "brandItemNumber": "110781 100035439 色 ブラウン（100035439）",
+      "season": "2023年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33474/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX RACER PADDED BRA COLORBLOCKED",
+      "relatedNames": [
+        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （グラウト）"
+      ]
+    },
+    {
+      "name": "ラックス レーサー パデッド ブラ カラーブロックド / LUX RACER PADDED BRA COLORBLOCKED （ブラック／ベクターブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33475_1_l.jpg",
+      "productNumber": "RE1759EW33475",
+      "brandItemNumber": "110781 100035437 色 ブラック／ベクターブルー（100035437）",
+      "season": "2023年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33475/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX RACER PADDED BRA COLORBLOCKED",
+      "relatedNames": [
+        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （ブラック）"
       ]
     },
     {
@@ -10104,32 +10248,6 @@
       "relatedNames": []
     },
     {
-      "name": "クロス チェック ウーヴン ショーツ / RI CROSS CHECK WOVEN SHORT （グリーン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM40525_1_l.jpg",
-      "productNumber": "RE1759EM40525",
-      "brandItemNumber": "119547 100215500 色 グリーン（100215500）",
-      "season": "2025年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM40525/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "RI CROSS CHECK WOVEN SHORT",
-      "relatedNames": []
-    },
-    {
-      "name": "クロス チェック ウーヴン ショーツ / RI CROSS CHECK WOVEN SHORT （ブルー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM40527_1_l.jpg",
-      "productNumber": "RE1759EM40527",
-      "brandItemNumber": "119547 100215501 色 ブルー（100215501）",
-      "season": "2025年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM40527/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "RI CROSS CHECK WOVEN SHORT",
-      "relatedNames": []
-    },
-    {
       "name": "アスリート Tシャツ / ATHLETE TEE （レッド）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM40533_1_l.jpg",
       "productNumber": "RE1759EM40533",
@@ -11390,6 +11508,32 @@
       "relatedNames": []
     },
     {
+      "name": "クラシックレザー 1983 ヴィンテージ / CLASSIC LEATHER 1983 VINTAGE （ダークブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041128_1_l.jpg",
+      "productNumber": "RE1759BU041128",
+      "brandItemNumber": "132119 100230474 色 ダークブラウン（100230474）",
+      "season": "2025年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041128/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "CLASSIC LEATHER 1983 VINTAGE",
+      "relatedNames": []
+    },
+    {
+      "name": "クラシックレザー 1983 ヴィンテージ / CLASSIC LEATHER 1983 VINTAGE （フットウェアホワイト）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041372_1_l.jpg",
+      "productNumber": "RE1759BU041372",
+      "brandItemNumber": "134990 100230470 色 フットウェアホワイト（100230470）",
+      "season": "2025年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041372/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "CLASSIC LEATHER 1983 VINTAGE",
+      "relatedNames": []
+    },
+    {
       "name": "フィナーレ / FINALE SA （グリットゴールド）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041138_1_l.jpg",
       "productNumber": "RE1759BU041138",
@@ -11568,19 +11712,6 @@
       "season": "2025年 秋冬",
       "brandItemFirstDigit": "1",
       "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041162/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "CAMARGUE",
-      "relatedNames": []
-    },
-    {
-      "name": "カマルグ / CAMARGUE （ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041163_1_l.jpg",
-      "productNumber": "RE1759BU041163",
-      "brandItemNumber": "132126 100230440 色 ブラック（100230440）",
-      "season": "2025年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041163/",
       "brandCode": "RE1759",
       "brandName": "REEBOK",
       "englishKey": "CAMARGUE",
@@ -14230,6 +14361,19 @@
       "season": "2026年 秋冬",
       "brandItemFirstDigit": "1",
       "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041731/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "FS HI",
+      "relatedNames": []
+    },
+    {
+      "name": "フリースタイル ハイ / FS HI （ブラック/ゴールド）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042942_1_l.jpg",
+      "productNumber": "RE1759BW042942",
+      "brandItemNumber": "103475 100271746 色 ブラック/ゴールド（100271746）",
+      "season": "2026年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042942/",
       "brandCode": "RE1759",
       "brandName": "REEBOK",
       "englishKey": "FS HI",
@@ -23310,7 +23454,7 @@
       "relatedNames": []
     },
     {
-      "name": "エヌピーシー インシグニア / NPC INSIGNIA （ホワイト）",
+      "name": "エヌピーシー インシグニア / Reebok x Hed Mayner NPC INSIGNIA （ホワイト）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043482_1_l.jpg",
       "productNumber": "RE1759BU043482",
       "brandItemNumber": "174186 100288745 色 ホワイト（100288745）",
@@ -23319,11 +23463,11 @@
       "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043482/",
       "brandCode": "RE1759",
       "brandName": "REEBOK",
-      "englishKey": "NPC INSIGNIA",
+      "englishKey": "REEBOK X HED MAYNER NPC INSIGNIA",
       "relatedNames": []
     },
     {
-      "name": "エヌピーシー インシグニア / NPC INSIGNIA （ホワイト）",
+      "name": "エヌピーシー インシグニア / Reebok x Hed Mayner NPC INSIGNIA （ホワイト）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043483_1_l.jpg",
       "productNumber": "RE1759BU043483",
       "brandItemNumber": "174186 100283272 色 ホワイト（100283272）",
@@ -23332,11 +23476,11 @@
       "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043483/",
       "brandCode": "RE1759",
       "brandName": "REEBOK",
-      "englishKey": "NPC INSIGNIA",
+      "englishKey": "REEBOK X HED MAYNER NPC INSIGNIA",
       "relatedNames": []
     },
     {
-      "name": "エヌピーシー インシグニア / NPC INSIGNIA （フットウェアホワイト）",
+      "name": "エヌピーシー インシグニア / Reebok x Hed Mayner NPC INSIGNIA （フットウェアホワイト）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043484_1_l.jpg",
       "productNumber": "RE1759BU043484",
       "brandItemNumber": "174186 100284717 色 フットウェアホワイト（100284717）",
@@ -23345,7 +23489,7 @@
       "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043484/",
       "brandCode": "RE1759",
       "brandName": "REEBOK",
-      "englishKey": "NPC INSIGNIA",
+      "englishKey": "REEBOK X HED MAYNER NPC INSIGNIA",
       "relatedNames": []
     },
     {
@@ -23717,15 +23861,72 @@
   ],
   "groups": [
     {
+      "englishKey": "FS HI",
+      "main": {
+        "name": "フリースタイル ハイ / FS HI （ブラック/ゴールド）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042942_1_l.jpg",
+        "productNumber": "RE1759BW042942",
+        "brandItemNumber": "103475 100271746 色 ブラック/ゴールド（100271746）",
+        "season": "2026年 秋冬",
+        "brandItemFirstDigit": "1",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042942/",
+        "brandCode": "RE1759",
+        "brandName": "REEBOK",
+        "englishKey": "FS HI",
+        "relatedNames": []
+      },
+      "related": [
+        {
+          "name": "フリースタイル ハイ / FS HI （フットウェアホワイト）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041731_1_l.jpg",
+          "productNumber": "RE1759BW041731",
+          "brandItemNumber": "158559 100258947 色 フットウェアホワイト（100258947）",
+          "season": "2026年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041731/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "FS HI",
+          "relatedNames": []
+        },
+        {
+          "name": "フリースタイル ハイ / FS HI （ホワイト）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW043123_1_l.jpg",
+          "productNumber": "RE1759BW043123",
+          "brandItemNumber": "103475 100000103 色 ホワイト（100000103）",
+          "season": "2026年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW043123/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "FS HI",
+          "relatedNames": []
+        },
+        {
+          "name": "フリースタイル ハイ / FS HI （ブラック）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW043124_1_l.jpg",
+          "productNumber": "RE1759BW043124",
+          "brandItemNumber": "103475 100000102 色 ブラック（100000102）",
+          "season": "2026年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW043124/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "FS HI",
+          "relatedNames": []
+        }
+      ]
+    },
+    {
       "englishKey": "X T DRAGON QUEST X VINTAGE TEE",
       "main": {
-        "name": "ドラゴンクエスト Ⅳ x ヴィンテージTシャツ / DRAGON QUEST Ⅳ x VINTAGE TEE （ブラック/グリーン）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU043474_1_l.jpg",
-        "productNumber": "RE1759EU043474",
-        "brandItemNumber": "RB00161 R00218 色 Ⅳ/ブラックグリーン（R00218）",
+        "name": "ドラゴンクエスト Ⅲ x ヴィンテージTシャツ / DRAGON QUEST Ⅲ x VINTAGE TEE （ブラック/バーガンディ）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU043475_1_l.jpg",
+        "productNumber": "RE1759EU043475",
+        "brandItemNumber": "RB00161 R00217 色 Ⅲ/ブラックバーガンディ（R00217）",
         "season": "2026年 秋冬",
         "brandItemFirstDigit": "0",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU043474/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU043475/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "X T DRAGON QUEST X VINTAGE TEE",
@@ -23873,13 +24074,13 @@
           ]
         },
         {
-          "name": "ドラゴンクエスト Ⅲ x ヴィンテージTシャツ / DRAGON QUEST Ⅲ x VINTAGE TEE （ブラック/バーガンディ）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU043475_1_l.jpg",
-          "productNumber": "RE1759EU043475",
-          "brandItemNumber": "RB00161 R00217 色 Ⅲ/ブラックバーガンディ（R00217）",
+          "name": "ドラゴンクエスト Ⅳ x ヴィンテージTシャツ / DRAGON QUEST Ⅳ x VINTAGE TEE （ブラック/グリーン）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU043474_1_l.jpg",
+          "productNumber": "RE1759EU043474",
+          "brandItemNumber": "RB00161 R00218 色 Ⅳ/ブラックグリーン（R00218）",
           "season": "2026年 秋冬",
           "brandItemFirstDigit": "0",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU043475/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU043474/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "X T DRAGON QUEST X VINTAGE TEE",
@@ -23888,50 +24089,6 @@
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）"
           ]
-        }
-      ]
-    },
-    {
-      "englishKey": "NPC INSIGNIA",
-      "main": {
-        "name": "エヌピーシー インシグニア / NPC INSIGNIA （フットウェアホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043484_1_l.jpg",
-        "productNumber": "RE1759BU043484",
-        "brandItemNumber": "174186 100284717 色 フットウェアホワイト（100284717）",
-        "season": "2026年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043484/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "NPC INSIGNIA",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "エヌピーシー インシグニア / NPC INSIGNIA （ホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043482_1_l.jpg",
-          "productNumber": "RE1759BU043482",
-          "brandItemNumber": "174186 100288745 色 ホワイト（100288745）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043482/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "NPC INSIGNIA",
-          "relatedNames": []
-        },
-        {
-          "name": "エヌピーシー インシグニア / NPC INSIGNIA （ホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043483_1_l.jpg",
-          "productNumber": "RE1759BU043483",
-          "brandItemNumber": "174186 100283272 色 ホワイト（100283272）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043483/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "NPC INSIGNIA",
-          "relatedNames": []
         }
       ]
     }
@@ -25471,7 +25628,9 @@
     "RE1759EU043473",
     "RE1759BU043483",
     "RE1759EU043474",
-    "RE1759BU043484"
+    "RE1759BU043484",
+    "RE1759BW042942",
+    "RE1759EU043475"
   ],
-  "scanned": 2079
+  "scanned": 2076
 }

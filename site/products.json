@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:17:31.952Z",
+  "updatedAt": "2026-12-13T08:07:43.758Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -4290,21 +4290,6 @@
       "englishKey": "CL F VECTOR SHERPA PANT",
       "relatedNames": [
         "クラシック ベクター シェルパ ジャケット / CL F VECTOR SHERPA JKT （トレックグレー）"
-      ]
-    },
-    {
-      "name": "クラシック ベクター シェルパ パンツ / CL F VECTOR SHERPA PANT （ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM21285_1_l.jpg",
-      "productNumber": "RE1759EM21285",
-      "brandItemNumber": "BF753 IB8446 色 ブラック（IB8446）",
-      "season": "2022年 秋冬",
-      "brandItemFirstDigit": "7",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM21285/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "CL F VECTOR SHERPA PANT",
-      "relatedNames": [
-        "クラシック ベクター シェルパ ジャケット / CL F VECTOR SHERPA JKT （ブラック）"
       ]
     },
     {
@@ -11516,19 +11501,6 @@
       "season": "2025年 秋冬",
       "brandItemFirstDigit": "1",
       "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041155/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "CLASSIC NYLON 89",
-      "relatedNames": []
-    },
-    {
-      "name": "クラシック ナイロン 89 / CLASSIC NYLON 89 （グリッティグレー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041156_1_l.jpg",
-      "productNumber": "RE1759BU041156",
-      "brandItemNumber": "132128 100230500 色 グリッティグレー（100230500）",
-      "season": "2025年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041156/",
       "brandCode": "RE1759",
       "brandName": "REEBOK",
       "englishKey": "CLASSIC NYLON 89",
@@ -21011,32 +20983,6 @@
       "relatedNames": []
     },
     {
-      "name": "クラッシック トラックショート ハーフジップ / CLASIC TRACK SHORT HALF-ZIP （ホワイト）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU043017_1_l.jpg",
-      "productNumber": "RE1759EU043017",
-      "brandItemNumber": "A6553RS WHITE 色 ホワイト（WHITE）",
-      "season": "2025年 秋冬",
-      "brandItemFirstDigit": "6",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU043017/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "CLASIC TRACK SHORT HALF ZIP",
-      "relatedNames": []
-    },
-    {
-      "name": "クラッシック トラックショート ハーフジップ / CLASIC TRACK SHORT HALF-ZIP （ネイビー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU043018_1_l.jpg",
-      "productNumber": "RE1759EU043018",
-      "brandItemNumber": "A6553RS NAVY 色 ネイビー（NAVY）",
-      "season": "2025年 秋冬",
-      "brandItemFirstDigit": "6",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU043018/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "CLASIC TRACK SHORT HALF ZIP",
-      "relatedNames": []
-    },
-    {
       "name": "ZEN COURT / ゼン コート （ホワイト）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043024_1_l.jpg",
       "productNumber": "RE1759BU043024",
@@ -23948,13 +23894,13 @@
     {
       "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
       "main": {
-        "name": "ドラゴンクエスト Ⅶ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅶ x INSTAPUMP FURY 94 （ホワイト/イエローグリーン）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043631_1_l.jpg",
-        "productNumber": "RE1759BU043631",
-        "brandItemNumber": "179520 100290595 色 Ⅶ/ホワイトイエローグリーン（100290595）",
+        "name": "ドラゴンクエスト Ⅳ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅳ x INSTAPUMP FURY 94 （グリーン/ライトグレー）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043632_1_l.jpg",
+        "productNumber": "RE1759BU043632",
+        "brandItemNumber": "179520 100290584 色 Ⅳ/グリーンライトグレー（100290584）",
         "season": "2026年 秋冬",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043631/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043632/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -23962,18 +23908,18 @@
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-          "ドラゴンクエスト Ⅶ x ヴィンテージTシャツ / DRAGON QUEST Ⅶ x VINTAGE TEE （ブラック/ライムグリーン）"
+          "ドラゴンクエスト Ⅳ x ヴィンテージTシャツ / DRAGON QUEST Ⅳ x VINTAGE TEE （ブラック/グリーン）"
         ]
       },
       "related": [
         {
-          "name": "ドラゴンクエスト Ⅳ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅳ x INSTAPUMP FURY 94 （グリーン/ライトグレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043632_1_l.jpg",
-          "productNumber": "RE1759BU043632",
-          "brandItemNumber": "179520 100290584 色 Ⅳ/グリーンライトグレー（100290584）",
+          "name": "ドラゴンクエスト Ⅶ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅶ x INSTAPUMP FURY 94 （ホワイト/イエローグリーン）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043631_1_l.jpg",
+          "productNumber": "RE1759BU043631",
+          "brandItemNumber": "179520 100290595 色 Ⅶ/ホワイトイエローグリーン（100290595）",
           "season": "2026年 秋冬",
           "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043632/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043631/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -23981,7 +23927,7 @@
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-            "ドラゴンクエスト Ⅳ x ヴィンテージTシャツ / DRAGON QUEST Ⅳ x VINTAGE TEE （ブラック/グリーン）"
+            "ドラゴンクエスト Ⅶ x ヴィンテージTシャツ / DRAGON QUEST Ⅶ x VINTAGE TEE （ブラック/ライムグリーン）"
           ]
         },
         {
@@ -25670,7 +25616,8 @@
     "RE1759BW042942",
     "RE1759EU043475",
     "RE1759BU043384",
-    "RE1759BU043631"
+    "RE1759BU043631",
+    "RE1759BU043632"
   ],
-  "scanned": 2073
+  "scanned": 2068
 }

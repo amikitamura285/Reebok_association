@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T08:07:43.758Z",
+  "updatedAt": "2026-12-14T08:44:26.578Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -9035,19 +9035,6 @@
       "relatedNames": []
     },
     {
-      "name": "クラブシー 85 / CLUB C 85 （チョーク/イエロー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041001_1_l.jpg",
-      "productNumber": "RE1759BU041001",
-      "brandItemNumber": "118691 100208970 色 チョーク/イエロー（100208970）",
-      "season": "2025年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041001/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "CLUB C 85",
-      "relatedNames": []
-    },
-    {
       "name": "エンジン A / ENGINE A （ソーラーライム）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU40243_1_l.jpg",
       "productNumber": "RE1759BU40243",
@@ -16323,32 +16310,6 @@
       "brandCode": "RE1759",
       "brandName": "REEBOK",
       "englishKey": "RELORA",
-      "relatedNames": []
-    },
-    {
-      "name": "NFX トレーナー 2 / NFX TRAINER 2 （グリーン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042042_1_l.jpg",
-      "productNumber": "RE1759BM042042",
-      "brandItemNumber": "162114 100262403 色 グリーン（100262403）",
-      "season": "2026年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042042/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "NFX NFX TRAINER 2",
-      "relatedNames": []
-    },
-    {
-      "name": "NFX トレーナー 2 / NFX TRAINER 2 （ホワイト/レッド）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042043_1_l.jpg",
-      "productNumber": "RE1759BM042043",
-      "brandItemNumber": "162114 100262517 色 ホワイト/レッド（100262517）",
-      "season": "2026年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042043/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "NFX NFX TRAINER 2",
       "relatedNames": []
     },
     {
@@ -23894,13 +23855,13 @@
     {
       "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
       "main": {
-        "name": "ドラゴンクエスト Ⅳ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅳ x INSTAPUMP FURY 94 （グリーン/ライトグレー）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043632_1_l.jpg",
-        "productNumber": "RE1759BU043632",
-        "brandItemNumber": "179520 100290584 色 Ⅳ/グリーンライトグレー（100290584）",
+        "name": "ドラゴンクエスト Ⅲ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅲ x INSTAPUMP FURY 94 （ボルドー/ブラック）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043633_1_l.jpg",
+        "productNumber": "RE1759BU043633",
+        "brandItemNumber": "179520 100290582 色 Ⅲ/ボルドーブラック（100290582）",
         "season": "2026年 秋冬",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043632/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043633/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -23908,7 +23869,7 @@
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-          "ドラゴンクエスト Ⅳ x ヴィンテージTシャツ / DRAGON QUEST Ⅳ x VINTAGE TEE （ブラック/グリーン）"
+          "ドラゴンクエスト Ⅲ x ヴィンテージTシャツ / DRAGON QUEST Ⅲ x VINTAGE TEE （ブラック/バーガンディ）"
         ]
       },
       "related": [
@@ -23931,13 +23892,13 @@
           ]
         },
         {
-          "name": "ドラゴンクエスト Ⅲ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅲ x INSTAPUMP FURY 94 （ボルドー/ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043633_1_l.jpg",
-          "productNumber": "RE1759BU043633",
-          "brandItemNumber": "179520 100290582 色 Ⅲ/ボルドーブラック（100290582）",
+          "name": "ドラゴンクエスト Ⅳ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅳ x INSTAPUMP FURY 94 （グリーン/ライトグレー）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043632_1_l.jpg",
+          "productNumber": "RE1759BU043632",
+          "brandItemNumber": "179520 100290584 色 Ⅳ/グリーンライトグレー（100290584）",
           "season": "2026年 秋冬",
           "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043633/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043632/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -23945,7 +23906,7 @@
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-            "ドラゴンクエスト Ⅲ x ヴィンテージTシャツ / DRAGON QUEST Ⅲ x VINTAGE TEE （ブラック/バーガンディ）"
+            "ドラゴンクエスト Ⅳ x ヴィンテージTシャツ / DRAGON QUEST Ⅳ x VINTAGE TEE （ブラック/グリーン）"
           ]
         },
         {
@@ -25617,7 +25578,8 @@
     "RE1759EU043475",
     "RE1759BU043384",
     "RE1759BU043631",
-    "RE1759BU043632"
+    "RE1759BU043632",
+    "RE1759BU043633"
   ],
-  "scanned": 2068
+  "scanned": 2067
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:44:26.578Z",
+  "updatedAt": "2026-12-15T14:49:01.574Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -3839,7 +3839,7 @@
     }
   ],
   "codeGroups": [],
-  "globalScanned": 1719,
+  "globalScanned": 1724,
   "products": [
     {
       "name": "クラシックレザー / CLASSIC LEATHER （フットウェアホワイト）",
@@ -5596,6 +5596,32 @@
       "brandCode": "RE1759",
       "brandName": "REEBOK",
       "englishKey": "BB 4000 II",
+      "relatedNames": []
+    },
+    {
+      "name": "クラブシー リベンジ ヴィンテージ / CLUB C REVENGE VINTAGE （チョーク）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM33413_1_l.jpg",
+      "productNumber": "RE1759BM33413",
+      "brandItemNumber": "105955 100034035 色 チョーク（100034035）",
+      "season": "2023年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM33413/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "CLUB C REVENGE VINTAGE",
+      "relatedNames": []
+    },
+    {
+      "name": "クラブシー リベンジ ヴィンテージ / CLUB C REVENGE VINTAGE （チョーク）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM33414_1_l.jpg",
+      "productNumber": "RE1759BM33414",
+      "brandItemNumber": "105955 100034034 色 チョーク（100034034）",
+      "season": "2023年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM33414/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "CLUB C REVENGE VINTAGE",
       "relatedNames": []
     },
     {
@@ -11200,19 +11226,6 @@
       "season": "2025年 秋冬",
       "brandItemFirstDigit": "1",
       "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041099/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "AZ CLASSIC AZ",
-      "relatedNames": []
-    },
-    {
-      "name": "クラシック AZ / CLASSIC AZ （ゴールド）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041102_1_l.jpg",
-      "productNumber": "RE1759BU041102",
-      "brandItemNumber": "142540 100239549 色 ゴールド（100239549）",
-      "season": "2025年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041102/",
       "brandCode": "RE1759",
       "brandName": "REEBOK",
       "englishKey": "AZ CLASSIC AZ",
@@ -23853,15 +23866,46 @@
   ],
   "groups": [
     {
+      "englishKey": "CLUB C REVENGE VINTAGE",
+      "main": {
+        "name": "クラブシー リベンジ ヴィンテージ / CLUB C REVENGE VINTAGE （チョーク）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM33414_1_l.jpg",
+        "productNumber": "RE1759BM33414",
+        "brandItemNumber": "105955 100034034 色 チョーク（100034034）",
+        "season": "2023年 秋冬",
+        "brandItemFirstDigit": "1",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM33414/",
+        "brandCode": "RE1759",
+        "brandName": "REEBOK",
+        "englishKey": "CLUB C REVENGE VINTAGE",
+        "relatedNames": []
+      },
+      "related": [
+        {
+          "name": "クラブシー リベンジ ヴィンテージ / CLUB C REVENGE VINTAGE （チョーク）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM33413_1_l.jpg",
+          "productNumber": "RE1759BM33413",
+          "brandItemNumber": "105955 100034035 色 チョーク（100034035）",
+          "season": "2023年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM33413/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "CLUB C REVENGE VINTAGE",
+          "relatedNames": []
+        }
+      ]
+    },
+    {
       "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
       "main": {
-        "name": "ドラゴンクエスト Ⅲ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅲ x INSTAPUMP FURY 94 （ボルドー/ブラック）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043633_1_l.jpg",
-        "productNumber": "RE1759BU043633",
-        "brandItemNumber": "179520 100290582 色 Ⅲ/ボルドーブラック（100290582）",
+        "name": "ドラゴンクエスト Ⅱ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅱ x INSTAPUMP FURY 94 （ライトブルー/ブラック）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043634_1_l.jpg",
+        "productNumber": "RE1759BU043634",
+        "brandItemNumber": "179520 100290581 色 Ⅱ/ライトブルーブラック（100290581）",
         "season": "2026年 秋冬",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043633/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043634/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -23869,7 +23913,7 @@
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-          "ドラゴンクエスト Ⅲ x ヴィンテージTシャツ / DRAGON QUEST Ⅲ x VINTAGE TEE （ブラック/バーガンディ）"
+          "ドラゴンクエスト Ⅱ x ヴィンテージTシャツ / DRAGON QUEST Ⅱ x VINTAGE TEE （ブラック/ブルー）"
         ]
       },
       "related": [
@@ -23910,13 +23954,13 @@
           ]
         },
         {
-          "name": "ドラゴンクエスト Ⅱ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅱ x INSTAPUMP FURY 94 （ライトブルー/ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043634_1_l.jpg",
-          "productNumber": "RE1759BU043634",
-          "brandItemNumber": "179520 100290581 色 Ⅱ/ライトブルーブラック（100290581）",
+          "name": "ドラゴンクエスト Ⅲ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅲ x INSTAPUMP FURY 94 （ボルドー/ブラック）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043633_1_l.jpg",
+          "productNumber": "RE1759BU043633",
+          "brandItemNumber": "179520 100290582 色 Ⅲ/ボルドーブラック（100290582）",
           "season": "2026年 秋冬",
           "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043634/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043633/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -23924,7 +23968,7 @@
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-            "ドラゴンクエスト Ⅱ x ヴィンテージTシャツ / DRAGON QUEST Ⅱ x VINTAGE TEE （ブラック/ブルー）"
+            "ドラゴンクエスト Ⅲ x ヴィンテージTシャツ / DRAGON QUEST Ⅲ x VINTAGE TEE （ブラック/バーガンディ）"
           ]
         },
         {
@@ -24038,7 +24082,7 @@
       ]
     }
   ],
-  "newCount": 1,
+  "newCount": 2,
   "displayedMainProductNumbers": [
     "RE1759BC14839",
     "RE1759BC15740",
@@ -25579,7 +25623,9 @@
     "RE1759BU043384",
     "RE1759BU043631",
     "RE1759BU043632",
-    "RE1759BU043633"
+    "RE1759BU043633",
+    "RE1759BM33414",
+    "RE1759BU043634"
   ],
-  "scanned": 2067
+  "scanned": 2066
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:49:01.574Z",
+  "updatedAt": "2026-12-16T09:11:03.719Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -4051,6 +4051,32 @@
       ]
     },
     {
+      "name": "ドリームブレンド フルジップ フーディー / DreamBlend FZ Hoodie（ピュアグレー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM20111_1_l.jpg",
+      "productNumber": "RE1759EM20111",
+      "brandItemNumber": "100615 H49870 色 ピュアグレー（H49870）",
+      "season": "2023年 春夏",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM20111/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "DREAMBLEND FZ HOODIE",
+      "relatedNames": []
+    },
+    {
+      "name": "ドリームブレンド フルジップ フーディー / DreamBlend FZ Hoodie（スティーリーブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM20113_1_l.jpg",
+      "productNumber": "RE1759EM20113",
+      "brandItemNumber": "100615 H49869 色 スティーリーブルー（H49869）",
+      "season": "2023年 春夏",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM20113/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "DREAMBLEND FZ HOODIE",
+      "relatedNames": []
+    },
+    {
       "name": "レーサー ブラ / LUX RACER BRA - CB（ブラック）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20634_1_l.jpg",
       "productNumber": "RE1759EW20634",
@@ -5599,32 +5625,6 @@
       "relatedNames": []
     },
     {
-      "name": "クラブシー リベンジ ヴィンテージ / CLUB C REVENGE VINTAGE （チョーク）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM33413_1_l.jpg",
-      "productNumber": "RE1759BM33413",
-      "brandItemNumber": "105955 100034035 色 チョーク（100034035）",
-      "season": "2023年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM33413/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "CLUB C REVENGE VINTAGE",
-      "relatedNames": []
-    },
-    {
-      "name": "クラブシー リベンジ ヴィンテージ / CLUB C REVENGE VINTAGE （チョーク）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM33414_1_l.jpg",
-      "productNumber": "RE1759BM33414",
-      "brandItemNumber": "105955 100034034 色 チョーク（100034034）",
-      "season": "2023年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM33414/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "CLUB C REVENGE VINTAGE",
-      "relatedNames": []
-    },
-    {
       "name": "ホリデー ラックス ストラッピー スポーツ ブラ / HOLIDAY LUX STRAPPY SPORTS BRA （ボルダーベージュ）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33460_1_l.jpg",
       "productNumber": "RE1759EW33460",
@@ -6526,32 +6526,6 @@
       "brandCode": "RE1759",
       "brandName": "REEBOK",
       "englishKey": "SPEED JACKET",
-      "relatedNames": []
-    },
-    {
-      "name": "ストレングス 3.0 ショーツ AOP / STRENGTH 3.0 SHORT AOP （アーミーグリーン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM36193_1_l.jpg",
-      "productNumber": "RE1759EM36193",
-      "brandItemNumber": "DJS89 100036097 色 アーミーグリーン（100036097）",
-      "season": "2023年 秋冬",
-      "brandItemFirstDigit": "8",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM36193/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "AOP STRENGTH 3 SHORT AOP",
-      "relatedNames": []
-    },
-    {
-      "name": "ストレングス 3.0 ショーツ AOP / STRENGTH 3.0 SHORT AOP （ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM36194_1_l.jpg",
-      "productNumber": "RE1759EM36194",
-      "brandItemNumber": "DJS89 100034486 色 ブラック（100034486）",
-      "season": "2023年 秋冬",
-      "brandItemFirstDigit": "8",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM36194/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "AOP STRENGTH 3 SHORT AOP",
       "relatedNames": []
     },
     {
@@ -14280,6 +14254,19 @@
       "season": "2026年 秋冬",
       "brandItemFirstDigit": "1",
       "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041944/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "CHARGE RUN",
+      "relatedNames": []
+    },
+    {
+      "name": "チャージ ラン / CHARGE RUN （ホワイト）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042723_1_l.jpg",
+      "productNumber": "RE1759BW042723",
+      "brandItemNumber": "163447 100264258 色 ホワイト（100264258）",
+      "season": "2026年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042723/",
       "brandCode": "RE1759",
       "brandName": "REEBOK",
       "englishKey": "CHARGE RUN",
@@ -23866,32 +23853,58 @@
   ],
   "groups": [
     {
-      "englishKey": "CLUB C REVENGE VINTAGE",
+      "englishKey": "CHARGE RUN",
       "main": {
-        "name": "クラブシー リベンジ ヴィンテージ / CLUB C REVENGE VINTAGE （チョーク）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM33414_1_l.jpg",
-        "productNumber": "RE1759BM33414",
-        "brandItemNumber": "105955 100034034 色 チョーク（100034034）",
-        "season": "2023年 秋冬",
+        "name": "チャージ ラン / CHARGE RUN （ホワイト）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042723_1_l.jpg",
+        "productNumber": "RE1759BW042723",
+        "brandItemNumber": "163447 100264258 色 ホワイト（100264258）",
+        "season": "2026年 秋冬",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM33414/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042723/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
-        "englishKey": "CLUB C REVENGE VINTAGE",
+        "englishKey": "CHARGE RUN",
         "relatedNames": []
       },
       "related": [
         {
-          "name": "クラブシー リベンジ ヴィンテージ / CLUB C REVENGE VINTAGE （チョーク）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM33413_1_l.jpg",
-          "productNumber": "RE1759BM33413",
-          "brandItemNumber": "105955 100034035 色 チョーク（100034035）",
-          "season": "2023年 秋冬",
+          "name": "チャージ ラン / CHARGE RUN （ブラック）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041740_1_l.jpg",
+          "productNumber": "RE1759BW041740",
+          "brandItemNumber": "162130 100262372 色 ブラック（100262372）",
+          "season": "2026年 秋冬",
           "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM33413/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041740/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
-          "englishKey": "CLUB C REVENGE VINTAGE",
+          "englishKey": "CHARGE RUN",
+          "relatedNames": []
+        },
+        {
+          "name": "チャージ ラン / CHARGE RUN （ダークグレー）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041941_1_l.jpg",
+          "productNumber": "RE1759BM041941",
+          "brandItemNumber": "162129 100262370 色 ダークグレー（100262370）",
+          "season": "2026年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041941/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "CHARGE RUN",
+          "relatedNames": []
+        },
+        {
+          "name": "チャージ ラン / CHARGE RUN （ライトグレー）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041944_1_l.jpg",
+          "productNumber": "RE1759BM041944",
+          "brandItemNumber": "162129 100262368 色 ライトグレー（100262368）",
+          "season": "2026年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041944/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "CHARGE RUN",
           "relatedNames": []
         }
       ]
@@ -23899,13 +23912,13 @@
     {
       "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
       "main": {
-        "name": "ドラゴンクエスト Ⅱ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅱ x INSTAPUMP FURY 94 （ライトブルー/ブラック）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043634_1_l.jpg",
-        "productNumber": "RE1759BU043634",
-        "brandItemNumber": "179520 100290581 色 Ⅱ/ライトブルーブラック（100290581）",
+        "name": "ドラゴンクエスト Ⅹ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅹ x INSTAPUMP FURY 94 （ベージュ/レッド）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043635_1_l.jpg",
+        "productNumber": "RE1759BU043635",
+        "brandItemNumber": "179520 100290598 色 Ⅹ/ベージュレッド（100290598）",
         "season": "2026年 秋冬",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043634/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043635/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -23913,7 +23926,7 @@
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-          "ドラゴンクエスト Ⅱ x ヴィンテージTシャツ / DRAGON QUEST Ⅱ x VINTAGE TEE （ブラック/ブルー）"
+          "ドラゴンクエスト Ⅹ x ヴィンテージTシャツ / DRAGON QUEST Ⅹ x VINTAGE TEE （ブラック/レッド）"
         ]
       },
       "related": [
@@ -23972,13 +23985,13 @@
           ]
         },
         {
-          "name": "ドラゴンクエスト Ⅹ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅹ x INSTAPUMP FURY 94 （ベージュ/レッド）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043635_1_l.jpg",
-          "productNumber": "RE1759BU043635",
-          "brandItemNumber": "179520 100290598 色 Ⅹ/ベージュレッド（100290598）",
+          "name": "ドラゴンクエスト Ⅱ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅱ x INSTAPUMP FURY 94 （ライトブルー/ブラック）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043634_1_l.jpg",
+          "productNumber": "RE1759BU043634",
+          "brandItemNumber": "179520 100290581 色 Ⅱ/ライトブルーブラック（100290581）",
           "season": "2026年 秋冬",
           "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043635/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043634/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -23986,7 +23999,7 @@
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-            "ドラゴンクエスト Ⅹ x ヴィンテージTシャツ / DRAGON QUEST Ⅹ x VINTAGE TEE （ブラック/レッド）"
+            "ドラゴンクエスト Ⅱ x ヴィンテージTシャツ / DRAGON QUEST Ⅱ x VINTAGE TEE （ブラック/ブルー）"
           ]
         },
         {
@@ -25625,7 +25638,9 @@
     "RE1759BU043632",
     "RE1759BU043633",
     "RE1759BM33414",
-    "RE1759BU043634"
+    "RE1759BU043634",
+    "RE1759BW042723",
+    "RE1759BU043635"
   ],
-  "scanned": 2066
+  "scanned": 2061
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:00:39.051Z",
+  "updatedAt": "2026-12-17T22:55:17.836Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -166,40 +166,6 @@
       ]
     },
     {
-      "globalSlug": "instapump-fury-94-unisex-sneaker",
-      "englishKey": "INSTAPUMP FURY 94",
-      "main": {
-        "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU40258_1_l.jpg",
-        "productNumber": "RE1759BU40258",
-        "brandItemNumber": "120737 100211658 色 ホワイト（100211658）",
-        "season": "2026年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU40258/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "INSTAPUMP FURY 94",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/instapump-fury-94-unisex-sneaker-100211658-1839",
-        "globalSlug": "instapump-fury-94-unisex-sneaker"
-      },
-      "related": [
-        {
-          "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU40259_1_l.jpg",
-          "productNumber": "RE1759BU40259",
-          "brandItemNumber": "120737 100211657 色 ブラック（100211657）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU40259/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "INSTAPUMP FURY 94",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/instapump-fury-94-unisex-sneaker-100211657-1317",
-          "globalSlug": "instapump-fury-94-unisex-sneaker"
-        }
-      ]
-    },
-    {
       "globalSlug": "question-golf-unisex-shoes",
       "englishKey": "QUESTION GOLF",
       "main": {
@@ -316,40 +282,6 @@
       ]
     },
     {
-      "globalSlug": "club-c-85-unisex-sneaker",
-      "englishKey": "CLUB C 85",
-      "main": {
-        "name": "クラブシー 85 / CLUB C 85 （ホワイト/レッド）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041089_1_l.jpg",
-        "productNumber": "RE1759BU041089",
-        "brandItemNumber": "131898 100229839 色 ホワイト/レッド（100229839）",
-        "season": "2025年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041089/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "CLUB C 85",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/club-c-85-unisex-sneaker-100229839-2671",
-        "globalSlug": "club-c-85-unisex-sneaker"
-      },
-      "related": [
-        {
-          "name": "クラブシー 85 / CLUB C 85 （ホワイト/アップグレードグリーン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041090_1_l.jpg",
-          "productNumber": "RE1759BU041090",
-          "brandItemNumber": "131898 100229840 色 ホワイト/アップグレードグリーン（100229840）",
-          "season": "2025年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041090/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "CLUB C 85",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/club-c-85-unisex-sneaker-100229840-2672",
-          "globalSlug": "club-c-85-unisex-sneaker"
-        }
-      ]
-    },
-    {
       "globalSlug": "classic-az-sneakers",
       "englishKey": "AZ CLASSIC AZ",
       "main": {
@@ -398,40 +330,6 @@
       ]
     },
     {
-      "globalSlug": "nano-golf-unisex-shoes",
-      "englishKey": "NANO GOLF",
-      "main": {
-        "name": "ナノ ゴルフ / NANO GOLF （フットウェアホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041168_1_l.jpg",
-        "productNumber": "RE1759BU041168",
-        "brandItemNumber": "119058 100225424 色 フットウェアホワイト（100225424）",
-        "season": "2025年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041168/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "NANO GOLF",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/nano-golf-unisex-shoes-100225424-2456",
-        "globalSlug": "nano-golf-unisex-shoes"
-      },
-      "related": [
-        {
-          "name": "ナノ ゴルフ / NANO GOLF （ブラック/フットウェアホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041169_1_l.jpg",
-          "productNumber": "RE1759BU041169",
-          "brandItemNumber": "119058 100225425 色 ブラック/フットウェアホワイト（100225425）",
-          "season": "2025年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041169/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "NANO GOLF",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/nano-golf-unisex-shoes-100225425-2969",
-          "globalSlug": "nano-golf-unisex-shoes"
-        }
-      ]
-    },
-    {
       "globalSlug": "world-70-sneakers",
       "englishKey": "WORLD 70",
       "main": {
@@ -462,74 +360,6 @@
           "englishKey": "WORLD 70",
           "globalUrl": "https://www.reebok.eu/en-lt/products/world-70-sneakers-100257184-10300",
           "globalSlug": "world-70-sneakers"
-        }
-      ]
-    },
-    {
-      "globalSlug": "zig-dynamica-6-womens-shoes",
-      "englishKey": "ZIG DYNAMICA 6",
-      "main": {
-        "name": "ジグ ダイナミカ 6 / ZIG DYNAMICA 6 （コアブラック）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041328_1_l.jpg",
-        "productNumber": "RE1759BW041328",
-        "brandItemNumber": "131512 100225495 色 コアブラック（100225495）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041328/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "ZIG DYNAMICA 6",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/zig-dynamica-6-womens-shoes-100225495-2506",
-        "globalSlug": "zig-dynamica-6-womens-shoes"
-      },
-      "related": [
-        {
-          "name": "ジグ ダイナミカ 6 / ZIG DYNAMICA 6 （チョーク）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042008_1_l.jpg",
-          "productNumber": "RE1759BW042008",
-          "brandItemNumber": "131512 100244513 色 チョーク（100244513）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042008/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "ZIG DYNAMICA 6",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/zig-dynamica-6-womens-shoes-100244513-4049",
-          "globalSlug": "zig-dynamica-6-womens-shoes"
-        }
-      ]
-    },
-    {
-      "globalSlug": "floatzig-2",
-      "englishKey": "FLOATZIG 2",
-      "main": {
-        "name": "フロートジグ 2 / FLOATZIG 2 （ブラック/ホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041339_1_l.jpg",
-        "productNumber": "RE1759BM041339",
-        "brandItemNumber": "131513 100225503 色 ブラック/ホワイト（100225503）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041339/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "FLOATZIG 2",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/floatzig-2-100225503-1314",
-        "globalSlug": "floatzig-2"
-      },
-      "related": [
-        {
-          "name": "フロートジグ 2 / FLOATZIG 2 （ホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041340_1_l.jpg",
-          "productNumber": "RE1759BM041340",
-          "brandItemNumber": "131513 100225504 色 ホワイト（100225504）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041340/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FLOATZIG 2",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/floatzig-2-100225504-1035",
-          "globalSlug": "floatzig-2"
         }
       ]
     },
@@ -598,88 +428,6 @@
           "englishKey": "CL F FR TRACKPANT",
           "globalUrl": "https://www.reebok.eu/en-lt/products/cl-f-fr-trackpant-100250917-1714",
           "globalSlug": "cl-f-fr-trackpant"
-        }
-      ]
-    },
-    {
-      "globalSlug": "reebok-identity-basketball-tank",
-      "englishKey": "BB HALF COURT TANK",
-      "main": {
-        "name": "バスケットボール タンクトップ / BB HALF COURT TANK （アーミーグリーン）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM041629_1_l.jpg",
-        "productNumber": "RE1759EM041629",
-        "brandItemNumber": "143695 100242049 色 アーミーグリーン（100242049）",
-        "season": "2025年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM041629/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "BB HALF COURT TANK",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/reebok-identity-basketball-tank-100242049-3295",
-        "globalSlug": "reebok-identity-basketball-tank"
-      },
-      "related": [
-        {
-          "name": "バスケットボール タンクトップ / BB HALF COURT TANK （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM041630_1_l.jpg",
-          "productNumber": "RE1759EM041630",
-          "brandItemNumber": "143695 100242048 色 ブラック（100242048）",
-          "season": "2025年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM041630/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "BB HALF COURT TANK",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/reebok-identity-basketball-tank-100242048-1315",
-          "globalSlug": "reebok-identity-basketball-tank"
-        },
-        {
-          "name": "バスケットボール タンクトップ / BB HALF COURT TANK （ライトグレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM041631_1_l.jpg",
-          "productNumber": "RE1759EM041631",
-          "brandItemNumber": "143695 100242050 色 ライトグレー（100242050）",
-          "season": "2025年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM041631/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "BB HALF COURT TANK",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/reebok-identity-basketball-tank-100242050-3364",
-          "globalSlug": "reebok-identity-basketball-tank"
-        }
-      ]
-    },
-    {
-      "globalSlug": "reebok-identity-basketball-logo-tank",
-      "englishKey": "BB SL TANK",
-      "main": {
-        "name": "バスケットボール スリーブレスシャツ / BB SL TANK （アーミーグリーン）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM041654_1_l.jpg",
-        "productNumber": "RE1759EM041654",
-        "brandItemNumber": "143698 100242061 色 アーミーグリーン（100242061）",
-        "season": "2025年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM041654/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "BB SL TANK",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/reebok-identity-basketball-logo-tank-100242061-3295",
-        "globalSlug": "reebok-identity-basketball-logo-tank"
-      },
-      "related": [
-        {
-          "name": "バスケットボール スリーブレスシャツ / BB SL TANK （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM041655_1_l.jpg",
-          "productNumber": "RE1759EM041655",
-          "brandItemNumber": "143698 100242060 色 ブラック（100242060）",
-          "season": "2025年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM041655/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "BB SL TANK",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/reebok-identity-basketball-logo-tank-100242060-1315",
-          "globalSlug": "reebok-identity-basketball-logo-tank"
         }
       ]
     },
@@ -818,20 +566,6 @@
       },
       "related": [
         {
-          "name": "フロートジグ トレッド / FLOATZIG TREAD （オレンジ）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041709_1_l.jpg",
-          "productNumber": "RE1759BM041709",
-          "brandItemNumber": "146214 100247775 色 オレンジ（100247775）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041709/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FLOATZIG TREAD",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/floatzig-tread-mens-shoes-100247775-4300",
-          "globalSlug": "floatzig-tread-mens-shoes"
-        },
-        {
           "name": "フロートジグ トレッド / FLOATZIG TREAD （ブラック）",
           "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041710_1_l.jpg",
           "productNumber": "RE1759BM041710",
@@ -878,40 +612,6 @@
           "englishKey": "COURT CLEAN SA",
           "globalUrl": "https://www.reebok.eu/en-lt/products/court-clean-sneakers-100244977-4147",
           "globalSlug": "court-clean-sneakers"
-        }
-      ]
-    },
-    {
-      "globalSlug": "court-advance-sneakers",
-      "englishKey": "COURT ADVANCE",
-      "main": {
-        "name": "コート アドバンス / COURT ADVANCE （チョーク）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041744_1_l.jpg",
-        "productNumber": "RE1759BU041744",
-        "brandItemNumber": "146352 100244974 色 チョーク（100244974）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041744/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "COURT ADVANCE",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/court-advance-sneakers-100244974-4144",
-        "globalSlug": "court-advance-sneakers"
-      },
-      "related": [
-        {
-          "name": "コート アドバンス / COURT ADVANCE （ブラウン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU041745_1_l.jpg",
-          "productNumber": "RE1759BU041745",
-          "brandItemNumber": "146352 100244973 色 ブラウン（100244973）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU041745/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "COURT ADVANCE",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/court-advance-sneakers-100244973-4143",
-          "globalSlug": "court-advance-sneakers"
         }
       ]
     },
@@ -1108,40 +808,6 @@
       ]
     },
     {
-      "globalSlug": "floatzig-double-womens-shoes",
-      "englishKey": "FLOATZIG DOUBLE",
-      "main": {
-        "name": "フロートジグ ダブル / FLOATZIG DOUBLE （ブラック/ピンク）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041801_1_l.jpg",
-        "productNumber": "RE1759BW041801",
-        "brandItemNumber": "146119 100244468 色 ブラック/ピンク（100244468）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041801/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "FLOATZIG DOUBLE",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/floatzig-double-womens-shoes-100244468-4028",
-        "globalSlug": "floatzig-double-womens-shoes"
-      },
-      "related": [
-        {
-          "name": "フロートジグ ダブル / FLOATZIG DOUBLE （グレー/ライム）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041802_1_l.jpg",
-          "productNumber": "RE1759BW041802",
-          "brandItemNumber": "146119 100244469 色 グレー/ライム（100244469）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041802/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FLOATZIG DOUBLE",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/floatzig-double-womens-shoes-100244469-4029",
-          "globalSlug": "floatzig-double-womens-shoes"
-        }
-      ]
-    },
-    {
       "globalSlug": "floatzig-double-mens-shoes",
       "englishKey": "FLOATZIG DOUBLE",
       "main": {
@@ -1272,68 +938,6 @@
       ]
     },
     {
-      "globalSlug": "club-c-grounds-uk-womens-sneakers",
-      "englishKey": "UK CLUB C GROUNDS UK",
-      "main": {
-        "name": "クラブシー グラウンズ UK / CLUB C GROUNDS UK （チョーク）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041818_1_l.jpg",
-        "productNumber": "RE1759BW041818",
-        "brandItemNumber": "161987 100262103 色 チョーク（100262103）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041818/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "UK CLUB C GROUNDS UK",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/club-c-grounds-uk-womens-sneakers-100262103-262103",
-        "globalSlug": "club-c-grounds-uk-womens-sneakers"
-      },
-      "related": [
-        {
-          "name": "クラブシー グラウンズ UK / CLUB C GROUNDS UK （ブラウン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041864_1_l.jpg",
-          "productNumber": "RE1759BW041864",
-          "brandItemNumber": "146141 100244642 色 ブラウン（100244642）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041864/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "UK CLUB C GROUNDS UK",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/club-c-grounds-uk-womens-sneakers-100244642-4076",
-          "globalSlug": "club-c-grounds-uk-womens-sneakers"
-        },
-        {
-          "name": "クラブシー グラウンズ UK / CLUB C GROUNDS UK （グレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041865_1_l.jpg",
-          "productNumber": "RE1759BW041865",
-          "brandItemNumber": "146140 100244641 色 グレー（100244641）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041865/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "UK CLUB C GROUNDS UK",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/club-c-grounds-uk-womens-sneakers-100244641-4075",
-          "globalSlug": "club-c-grounds-uk-womens-sneakers"
-        },
-        {
-          "name": "クラブシー グラウンズ UK / CLUB C GROUNDS UK （ピンク）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041866_1_l.jpg",
-          "productNumber": "RE1759BW041866",
-          "brandItemNumber": "146140 100244640 色 ピンク（100244640）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041866/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "UK CLUB C GROUNDS UK",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/club-c-grounds-uk-womens-sneakers-100244640-4074",
-          "globalSlug": "club-c-grounds-uk-womens-sneakers"
-        }
-      ]
-    },
-    {
       "globalSlug": "nano-x5-edge-unisex-shoes",
       "englishKey": "X5 NANO X5 EDGE",
       "main": {
@@ -1450,85 +1054,23 @@
       ]
     },
     {
-      "globalSlug": "viva-speed-womens-shoes",
-      "englishKey": "VIVA SPEED",
-      "main": {
-        "name": "ビバスピード/VIVA SPEED （ブラック）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041855_1_l.jpg",
-        "productNumber": "RE1759BW041855",
-        "brandItemNumber": "162109 100262381 色 ブラック（100262381）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041855/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "VIVA SPEED",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/viva-speed-womens-shoes-100262381-262381",
-        "globalSlug": "viva-speed-womens-shoes"
-      },
-      "related": [
-        {
-          "name": "ビバスピード/VIVA SPEED （ムーン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041856_1_l.jpg",
-          "productNumber": "RE1759BW041856",
-          "brandItemNumber": "162109 100262384 色 ムーン（100262384）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041856/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "VIVA SPEED",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/viva-speed-womens-shoes-100262384-262384",
-          "globalSlug": "viva-speed-womens-shoes"
-        },
-        {
-          "name": "ビバスピード/VIVA SPEED （ホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041857_1_l.jpg",
-          "productNumber": "RE1759BW041857",
-          "brandItemNumber": "162109 100262383 色 ホワイト（100262383）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041857/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "VIVA SPEED",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/viva-speed-womens-shoes-100262383-262383",
-          "globalSlug": "viva-speed-womens-shoes"
-        }
-      ]
-    },
-    {
       "globalSlug": "viva-speed-mens-shoes",
       "englishKey": "VIVA SPEED",
       "main": {
-        "name": "ビバスピード/VIVA SPEED （ホワイト/オレンジ）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041859_1_l.jpg",
-        "productNumber": "RE1759BM041859",
-        "brandItemNumber": "162108 100262379 色 ホワイト/オレンジ（100262379）",
+        "name": "ビバスピード/VIVA SPEED （チョーク）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041860_1_l.jpg",
+        "productNumber": "RE1759BM041860",
+        "brandItemNumber": "162108 100262497 色 チョーク（100262497）",
         "season": "2026年 春夏",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041859/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041860/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "VIVA SPEED",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/viva-speed-mens-shoes-100262379-262379",
+        "globalUrl": "https://www.reebok.eu/en-lt/products/viva-speed-mens-shoes-100262497-262497",
         "globalSlug": "viva-speed-mens-shoes"
       },
       "related": [
-        {
-          "name": "ビバスピード/VIVA SPEED （チョーク）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041860_1_l.jpg",
-          "productNumber": "RE1759BM041860",
-          "brandItemNumber": "162108 100262497 色 チョーク（100262497）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041860/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "VIVA SPEED",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/viva-speed-mens-shoes-100262497-262497",
-          "globalSlug": "viva-speed-mens-shoes"
-        },
         {
           "name": "ビバスピード/VIVA SPEED （グレー）",
           "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041861_1_l.jpg",
@@ -1542,6 +1084,54 @@
           "englishKey": "VIVA SPEED",
           "globalUrl": "https://www.reebok.eu/en-lt/products/viva-speed-mens-shoes-100262380-262380",
           "globalSlug": "viva-speed-mens-shoes"
+        }
+      ]
+    },
+    {
+      "globalSlug": "club-c-grounds-uk-womens-sneakers",
+      "englishKey": "UK CLUB C GROUNDS UK",
+      "main": {
+        "name": "クラブシー グラウンズ UK / CLUB C GROUNDS UK （ブラウン）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041864_1_l.jpg",
+        "productNumber": "RE1759BW041864",
+        "brandItemNumber": "146141 100244642 色 ブラウン（100244642）",
+        "season": "2026年 春夏",
+        "brandItemFirstDigit": "1",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041864/",
+        "brandCode": "RE1759",
+        "brandName": "REEBOK",
+        "englishKey": "UK CLUB C GROUNDS UK",
+        "globalUrl": "https://www.reebok.eu/en-lt/products/club-c-grounds-uk-womens-sneakers-100244642-4076",
+        "globalSlug": "club-c-grounds-uk-womens-sneakers"
+      },
+      "related": [
+        {
+          "name": "クラブシー グラウンズ UK / CLUB C GROUNDS UK （グレー）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041865_1_l.jpg",
+          "productNumber": "RE1759BW041865",
+          "brandItemNumber": "146140 100244641 色 グレー（100244641）",
+          "season": "2026年 春夏",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041865/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "UK CLUB C GROUNDS UK",
+          "globalUrl": "https://www.reebok.eu/en-lt/products/club-c-grounds-uk-womens-sneakers-100244641-4075",
+          "globalSlug": "club-c-grounds-uk-womens-sneakers"
+        },
+        {
+          "name": "クラブシー グラウンズ UK / CLUB C GROUNDS UK （ピンク）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041866_1_l.jpg",
+          "productNumber": "RE1759BW041866",
+          "brandItemNumber": "146140 100244640 色 ピンク（100244640）",
+          "season": "2026年 春夏",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041866/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "UK CLUB C GROUNDS UK",
+          "globalUrl": "https://www.reebok.eu/en-lt/products/club-c-grounds-uk-womens-sneakers-100244640-4074",
+          "globalSlug": "club-c-grounds-uk-womens-sneakers"
         }
       ]
     },
@@ -1682,74 +1272,6 @@
       ]
     },
     {
-      "globalSlug": "charge-run-mens-sneakers",
-      "englishKey": "CHARGE RUN",
-      "main": {
-        "name": "チャージ ラン / CHARGE RUN （ブラウン）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041942_1_l.jpg",
-        "productNumber": "RE1759BM041942",
-        "brandItemNumber": "162129 100262371 色 ブラウン（100262371）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041942/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "CHARGE RUN",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/charge-run-mens-sneakers-100262371-262371",
-        "globalSlug": "charge-run-mens-sneakers"
-      },
-      "related": [
-        {
-          "name": "チャージ ラン / CHARGE RUN （ライトベージュ）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041943_1_l.jpg",
-          "productNumber": "RE1759BM041943",
-          "brandItemNumber": "162129 100262367 色 ライトベージュ（100262367）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041943/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "CHARGE RUN",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/charge-run-mens-sneakers-100262367-262367",
-          "globalSlug": "charge-run-mens-sneakers"
-        }
-      ]
-    },
-    {
-      "globalSlug": "zig-rise-womens-shoes",
-      "englishKey": "ZIG RISE SA",
-      "main": {
-        "name": "ジグ ライズ / ZIG RISE SA （チョーク）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041956_1_l.jpg",
-        "productNumber": "RE1759BW041956",
-        "brandItemNumber": "155958 100256061 色 チョーク（100256061）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041956/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "ZIG RISE SA",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/zig-rise-womens-shoes-100256061-4387",
-        "globalSlug": "zig-rise-womens-shoes"
-      },
-      "related": [
-        {
-          "name": "ジグ ライズ / ZIG RISE SA （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041957_1_l.jpg",
-          "productNumber": "RE1759BW041957",
-          "brandItemNumber": "155958 100256060 色 ブラック（100256060）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041957/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "ZIG RISE SA",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/zig-rise-womens-shoes-100256060-4386",
-          "globalSlug": "zig-rise-womens-shoes"
-        }
-      ]
-    },
-    {
       "globalSlug": "zig-kinetica-3-5-edge-running-shoes",
       "englishKey": "ZIG KINETICA 3 EDGE",
       "main": {
@@ -1866,204 +1388,6 @@
       ]
     },
     {
-      "globalSlug": "match-prime-v2-womens-sneakers",
-      "englishKey": "V2 MATCH PRIME V2",
-      "main": {
-        "name": "マッチ プライム V2 / MATCH PRIME V2 （チョーク）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042028_1_l.jpg",
-        "productNumber": "RE1759BW042028",
-        "brandItemNumber": "161820 100261904 色 チョーク（100261904）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042028/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "V2 MATCH PRIME V2",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/match-prime-v2-womens-sneakers-100261904-261904",
-        "globalSlug": "match-prime-v2-womens-sneakers"
-      },
-      "related": [
-        {
-          "name": "マッチ プライム V2 / MATCH PRIME V2 （フットウェアホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042030_1_l.jpg",
-          "productNumber": "RE1759BW042030",
-          "brandItemNumber": "161820 100261906 色 フットウェアホワイト（100261906）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042030/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "V2 MATCH PRIME V2",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/match-prime-v2-womens-sneakers-100261906-261906",
-          "globalSlug": "match-prime-v2-womens-sneakers"
-        }
-      ]
-    },
-    {
-      "globalSlug": "match-prime-v2-womens-sneakers",
-      "englishKey": "V2 MATCH PRIME V2",
-      "main": {
-        "name": "マッチ プライム V2 / MATCH PRIME V2 （フットウェアホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042029_1_l.jpg",
-        "productNumber": "RE1759BW042029",
-        "brandItemNumber": "161820 100261903 色 フットウェアホワイト（100261903）",
-        "season": "2026年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042029/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "V2 MATCH PRIME V2",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/match-prime-v2-womens-sneakers-100261903-261903",
-        "globalSlug": "match-prime-v2-womens-sneakers"
-      },
-      "related": [
-        {
-          "name": "マッチ プライム V2 / MATCH PRIME V2 （チョーク）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042031_1_l.jpg",
-          "productNumber": "RE1759BW042031",
-          "brandItemNumber": "161820 100261905 色 チョーク（100261905）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042031/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "V2 MATCH PRIME V2",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/match-prime-v2-womens-sneakers-100261905-261905",
-          "globalSlug": "match-prime-v2-womens-sneakers"
-        }
-      ]
-    },
-    {
-      "globalSlug": "relora-womens-running-shoes",
-      "englishKey": "RELORA",
-      "main": {
-        "name": "レロラ / RELORA （ソフトグレー）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042036_1_l.jpg",
-        "productNumber": "RE1759BW042036",
-        "brandItemNumber": "162111 100262518 色 ソフトグレー（100262518）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042036/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "RELORA",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/relora-womens-running-shoes-100262518-262518",
-        "globalSlug": "relora-womens-running-shoes"
-      },
-      "related": [
-        {
-          "name": "レロラ / RELORA （ムーン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042037_1_l.jpg",
-          "productNumber": "RE1759BW042037",
-          "brandItemNumber": "162111 100262391 色 ムーン（100262391）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042037/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "RELORA",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/relora-womens-running-shoes-100262391-262391",
-          "globalSlug": "relora-womens-running-shoes"
-        },
-        {
-          "name": "レロラ / RELORA （ピンク）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042038_1_l.jpg",
-          "productNumber": "RE1759BW042038",
-          "brandItemNumber": "162111 100262390 色 ピンク（100262390）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042038/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "RELORA",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/relora-womens-running-shoes-100262390-262390",
-          "globalSlug": "relora-womens-running-shoes"
-        },
-        {
-          "name": "レロラ / RELORA （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042039_1_l.jpg",
-          "productNumber": "RE1759BW042039",
-          "brandItemNumber": "162111 100262389 色 ブラック（100262389）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042039/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "RELORA",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/relora-womens-running-shoes-100262389-262389",
-          "globalSlug": "relora-womens-running-shoes"
-        }
-      ]
-    },
-    {
-      "globalSlug": "nfx-2-mens-sneakers",
-      "englishKey": "NFX NFX TRAINER 2",
-      "main": {
-        "name": "NFX トレーナー 2 / NFX TRAINER 2 （ブラック）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042044_1_l.jpg",
-        "productNumber": "RE1759BM042044",
-        "brandItemNumber": "162114 100262516 色 ブラック（100262516）",
-        "season": "2026年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042044/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "NFX NFX TRAINER 2",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/nfx-2-mens-sneakers-100262516-262516",
-        "globalSlug": "nfx-2-mens-sneakers"
-      },
-      "related": [
-        {
-          "name": "NFX トレーナー 2 / NFX TRAINER 2 （ネイビー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042045_1_l.jpg",
-          "productNumber": "RE1759BM042045",
-          "brandItemNumber": "162114 100262404 色 ネイビー（100262404）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042045/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "NFX NFX TRAINER 2",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/nfx-2-mens-sneakers-100262404-262404",
-          "globalSlug": "nfx-2-mens-sneakers"
-        }
-      ]
-    },
-    {
-      "globalSlug": "floatzig-2-mens-shoes",
-      "englishKey": "FLOATZIG 2",
-      "main": {
-        "name": "フロートジグ 2 / FLOATZIG 2 （グレー）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042050_1_l.jpg",
-        "productNumber": "RE1759BM042050",
-        "brandItemNumber": "131513 100244495 色 グレー（100244495）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042050/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "FLOATZIG 2",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/floatzig-2-mens-shoes-100244495-4039",
-        "globalSlug": "floatzig-2-mens-shoes"
-      },
-      "related": [
-        {
-          "name": "フロートジグ 2 / FLOATZIG 2 （ブルー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042052_1_l.jpg",
-          "productNumber": "RE1759BM042052",
-          "brandItemNumber": "131513 100244492 色 ブルー（100244492）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042052/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "FLOATZIG 2",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/floatzig-2-mens-shoes-100244492-4037",
-          "globalSlug": "floatzig-2-mens-shoes"
-        }
-      ]
-    },
-    {
       "globalSlug": "premier-road-control-sneakers",
       "englishKey": "PREMIER ROAD CONTROL",
       "main": {
@@ -2108,54 +1432,6 @@
           "englishKey": "PREMIER ROAD CONTROL",
           "globalUrl": "https://www.reebok.eu/en-lt/products/premier-road-control-sneakers-100245178-8833",
           "globalSlug": "premier-road-control-sneakers"
-        }
-      ]
-    },
-    {
-      "globalSlug": "relora-mens-running-shoes",
-      "englishKey": "RELORA",
-      "main": {
-        "name": "レロラ / RELORA （ホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042058_1_l.jpg",
-        "productNumber": "RE1759BM042058",
-        "brandItemNumber": "162110 100262515 色 ホワイト（100262515）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042058/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "RELORA",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/relora-mens-running-shoes-100262515-262515",
-        "globalSlug": "relora-mens-running-shoes"
-      },
-      "related": [
-        {
-          "name": "レロラ / RELORA （ネイビー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042060_1_l.jpg",
-          "productNumber": "RE1759BM042060",
-          "brandItemNumber": "162110 100262387 色 ネイビー（100262387）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042060/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "RELORA",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/relora-mens-running-shoes-100262387-262387",
-          "globalSlug": "relora-mens-running-shoes"
-        },
-        {
-          "name": "レロラ / RELORA （グレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042061_1_l.jpg",
-          "productNumber": "RE1759BM042061",
-          "brandItemNumber": "162110 100262388 色 グレー（100262388）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042061/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "RELORA",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/relora-mens-running-shoes-100262388-262388",
-          "globalSlug": "relora-mens-running-shoes"
         }
       ]
     },
@@ -2272,40 +1548,6 @@
           "englishKey": "COURT ADVANCE SA",
           "globalUrl": "https://www.reebok.eu/en-lt/products/court-advance-womens-sneakers-100244960-4137",
           "globalSlug": "court-advance-womens-sneakers"
-        }
-      ]
-    },
-    {
-      "globalSlug": "court-advance-vulc-womens-sneakers",
-      "englishKey": "COURT ADVANCE VULC",
-      "main": {
-        "name": "コート アドバンス バルク / COURT ADVANCE VULC （アクア）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042099_1_l.jpg",
-        "productNumber": "RE1759BW042099",
-        "brandItemNumber": "160026 100261526 色 アクア（100261526）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042099/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "COURT ADVANCE VULC",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/court-advance-vulc-womens-sneakers-100261526-261526",
-        "globalSlug": "court-advance-vulc-womens-sneakers"
-      },
-      "related": [
-        {
-          "name": "コート アドバンス バルク / COURT ADVANCE VULC （ライトグレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042100_1_l.jpg",
-          "productNumber": "RE1759BW042100",
-          "brandItemNumber": "160026 100261525 色 ライトグレー（100261525）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042100/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "COURT ADVANCE VULC",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/court-advance-vulc-womens-sneakers-100261525-261525",
-          "globalSlug": "court-advance-vulc-womens-sneakers"
         }
       ]
     },
@@ -2578,40 +1820,6 @@
           "englishKey": "LUX GRAPHIC SLEEVELESS HOODIE",
           "globalUrl": "https://www.reebok.eu/en-lt/products/lux-graphic-sleeveless-hoodie-100254374-11019",
           "globalSlug": "lux-graphic-sleeveless-hoodie"
-        }
-      ]
-    },
-    {
-      "globalSlug": "id-train-cutout-long-sleeve",
-      "englishKey": "ID TRAIN CUTOUT LONG SLEEVE",
-      "main": {
-        "name": "トレイン カットアウト ロングスリーブ / ID TRAIN CUTOUT LONG SLEEVE （ブラック）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW042383_1_l.jpg",
-        "productNumber": "RE1759EW042383",
-        "brandItemNumber": "155398 100254412 色 ブラック（100254412）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW042383/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "ID TRAIN CUTOUT LONG SLEEVE",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/id-train-cutout-long-sleeve-100254412-11019",
-        "globalSlug": "id-train-cutout-long-sleeve"
-      },
-      "related": [
-        {
-          "name": "トレイン カットアウト ロングスリーブ / ID TRAIN CUTOUT LONG SLEEVE （ピンク）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW042384_1_l.jpg",
-          "productNumber": "RE1759EW042384",
-          "brandItemNumber": "155398 100254413 色 ピンク（100254413）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW042384/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "ID TRAIN CUTOUT LONG SLEEVE",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/id-train-cutout-long-sleeve-100254413-4455",
-          "globalSlug": "id-train-cutout-long-sleeve"
         }
       ]
     },
@@ -3620,40 +2828,6 @@
       ]
     },
     {
-      "globalSlug": "reebok-x-bbc-board-flip",
-      "englishKey": "BBC ICE CREAM BOARD FLIP",
-      "main": {
-        "name": "ボード フリップ / BBC ICE CREAM BOARD FLIP （レッド）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043145_1_l.jpg",
-        "productNumber": "RE1759BU043145",
-        "brandItemNumber": "164528 100267090 色 レッド（100267090）",
-        "season": "2026年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043145/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "BBC ICE CREAM BOARD FLIP",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/reebok-x-bbc-board-flip-100267090-267090",
-        "globalSlug": "reebok-x-bbc-board-flip"
-      },
-      "related": [
-        {
-          "name": "ボード フリップ / BBC ICE CREAM BOARD FLIP （グリーン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043146_1_l.jpg",
-          "productNumber": "RE1759BU043146",
-          "brandItemNumber": "166294 100268281 色 グリーン（100268281）",
-          "season": "2026年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043146/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "BBC ICE CREAM BOARD FLIP",
-          "globalUrl": "https://www.reebok.eu/en-lt/products/reebok-x-bbc-board-flip-100268281-268281",
-          "globalSlug": "reebok-x-bbc-board-flip"
-        }
-      ]
-    },
-    {
       "globalSlug": "starcrest-relaxed-mens-t-shirt",
       "englishKey": "T STARCREST RELAXED T SHIRT",
       "main": {
@@ -3839,7 +3013,7 @@
     }
   ],
   "codeGroups": [],
-  "globalScanned": 1727,
+  "globalScanned": 1415,
   "products": [
     {
       "name": "クラシックレザー / CLASSIC LEATHER （フットウェアホワイト）",
@@ -16462,32 +15636,6 @@
       ]
     },
     {
-      "name": "コート アドバンス バルク / COURT ADVANCE VULC （アクア）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042099_1_l.jpg",
-      "productNumber": "RE1759BW042099",
-      "brandItemNumber": "160026 100261526 色 アクア（100261526）",
-      "season": "2026年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042099/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "COURT ADVANCE VULC",
-      "relatedNames": []
-    },
-    {
-      "name": "コート アドバンス バルク / COURT ADVANCE VULC （ライトグレー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042100_1_l.jpg",
-      "productNumber": "RE1759BW042100",
-      "brandItemNumber": "160026 100261525 色 ライトグレー（100261525）",
-      "season": "2026年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042100/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "COURT ADVANCE VULC",
-      "relatedNames": []
-    },
-    {
       "name": "ベース トレイル ロー / BASE TRAIL LOW （ブラック）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042110_1_l.jpg",
       "productNumber": "RE1759BM042110",
@@ -23771,13 +22919,13 @@
     {
       "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
       "main": {
-        "name": "ドラゴンクエスト Ⅰ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅰ x INSTAPUMP FURY 94 （ネイビー/オレンジ）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043636_1_l.jpg",
-        "productNumber": "RE1759BU043636",
-        "brandItemNumber": "179520 100290576 色 Ⅰ/ネイビーオレンジ（100290576）",
+        "name": "ドラゴンクエスト Ⅸ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅸ x INSTAPUMP FURY 94 （ホワイト/アイボリー）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043637_1_l.jpg",
+        "productNumber": "RE1759BU043637",
+        "brandItemNumber": "179520 100290597 色 Ⅸ/ホワイトアイボリー（100290597）",
         "season": "2026年 秋冬",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043636/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043637/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -23785,7 +22933,7 @@
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-          "ドラゴンクエスト Ⅰ x ヴィンテージTシャツ / DRAGON QUEST Ⅰ x VINTAGE TEE （ブラック/オレンジ）"
+          "ドラゴンクエスト Ⅸ x ヴィンテージTシャツ / DRAGON QUEST Ⅸ x VINTAGE TEE （ブラック/ホワイト）"
         ]
       },
       "related": [
@@ -23880,13 +23028,13 @@
           ]
         },
         {
-          "name": "ドラゴンクエスト Ⅸ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅸ x INSTAPUMP FURY 94 （ホワイト/アイボリー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043637_1_l.jpg",
-          "productNumber": "RE1759BU043637",
-          "brandItemNumber": "179520 100290597 色 Ⅸ/ホワイトアイボリー（100290597）",
+          "name": "ドラゴンクエスト Ⅰ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅰ x INSTAPUMP FURY 94 （ネイビー/オレンジ）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043636_1_l.jpg",
+          "productNumber": "RE1759BU043636",
+          "brandItemNumber": "179520 100290576 色 Ⅰ/ネイビーオレンジ（100290576）",
           "season": "2026年 秋冬",
           "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043637/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043636/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -23894,7 +23042,7 @@
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-            "ドラゴンクエスト Ⅸ x ヴィンテージTシャツ / DRAGON QUEST Ⅸ x VINTAGE TEE （ブラック/ホワイト）"
+            "ドラゴンクエスト Ⅰ x ヴィンテージTシャツ / DRAGON QUEST Ⅰ x VINTAGE TEE （ブラック/オレンジ）"
           ]
         },
         {
@@ -25500,7 +24648,8 @@
     "RE1759BU043634",
     "RE1759BW042723",
     "RE1759BU043635",
-    "RE1759BU043636"
+    "RE1759BU043636",
+    "RE1759BU043637"
   ],
-  "scanned": 2056
+  "scanned": 2054
 }

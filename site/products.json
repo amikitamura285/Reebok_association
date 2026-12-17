@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:11:03.719Z",
+  "updatedAt": "2026-12-17T01:00:39.051Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -3839,7 +3839,7 @@
     }
   ],
   "codeGroups": [],
-  "globalScanned": 1724,
+  "globalScanned": 1727,
   "products": [
     {
       "name": "クラシックレザー / CLASSIC LEATHER （フットウェアホワイト）",
@@ -4049,32 +4049,6 @@
         "インスタ ポンプフューリー サンダル ジップ / INSTAPUMP FURY SANDAL ZIP （ムーンストーン）",
         "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （チョーク）"
       ]
-    },
-    {
-      "name": "ドリームブレンド フルジップ フーディー / DreamBlend FZ Hoodie（ピュアグレー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM20111_1_l.jpg",
-      "productNumber": "RE1759EM20111",
-      "brandItemNumber": "100615 H49870 色 ピュアグレー（H49870）",
-      "season": "2023年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM20111/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "DREAMBLEND FZ HOODIE",
-      "relatedNames": []
-    },
-    {
-      "name": "ドリームブレンド フルジップ フーディー / DreamBlend FZ Hoodie（スティーリーブルー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM20113_1_l.jpg",
-      "productNumber": "RE1759EM20113",
-      "brandItemNumber": "100615 H49869 色 スティーリーブルー（H49869）",
-      "season": "2023年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM20113/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "DREAMBLEND FZ HOODIE",
-      "relatedNames": []
     },
     {
       "name": "レーサー ブラ / LUX RACER BRA - CB（ブラック）",
@@ -4801,34 +4775,6 @@
       "season": "2023年 秋冬",
       "brandItemFirstDigit": "1",
       "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33472/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "ID ID TRAIN CAMO BRA",
-      "relatedNames": []
-    },
-    {
-      "name": "ID トレイン カモ ブラ / ID TRAIN CAMO BRA（バイオレットヘイズ）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW23291_1_l.jpg",
-      "productNumber": "RE1759EW23291",
-      "brandItemNumber": "111166 HT6046 色 バイオレットヘイズ（HT6046）",
-      "season": "2023年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW23291/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "ID ID TRAIN CAMO BRA",
-      "relatedNames": [
-        "トレイン カモ タイツ / ID Train Camo Tight（バイオレットヘイズ）"
-      ]
-    },
-    {
-      "name": "ID トレイン カモ ブラ / ID TRAIN CAMO BRA（ハンターグリーン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW23292_1_l.jpg",
-      "productNumber": "RE1759EW23292",
-      "brandItemNumber": "111166 HT6047 色 ハンターグリーン（HT6047）",
-      "season": "2023年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW23292/",
       "brandCode": "RE1759",
       "brandName": "REEBOK",
       "englishKey": "ID ID TRAIN CAMO BRA",
@@ -8611,36 +8557,6 @@
       "englishKey": "ACTIV COLL DREAMBLEND FZ HOODIE",
       "relatedNames": [
         "アクティブ ドリームブレンド パンツ / ACTIV COLL DREAMBLEND PANT （グレー）"
-      ]
-    },
-    {
-      "name": "ID トレイン カモ ブラ / ID TRAIN CAMO BRA （グレー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW38829_1_l.jpg",
-      "productNumber": "RE1759EW38829",
-      "brandItemNumber": "116850 100203738 色 グレー（100203738）",
-      "season": "2024年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW38829/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "ID ID TRAIN CAMO BRA",
-      "relatedNames": [
-        "トレーニング カモ タイツ / ID TRAIN CAMO TIGHT （アッシュ）"
-      ]
-    },
-    {
-      "name": "ID トレイン カモ ブラ / ID TRAIN CAMO BRA （ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW38830_1_l.jpg",
-      "productNumber": "RE1759EW38830",
-      "brandItemNumber": "116850 100203739 色 ブラック（100203739）",
-      "season": "2024年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW38830/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "ID ID TRAIN CAMO BRA",
-      "relatedNames": [
-        "トレーニング カモ タイツ / ID TRAIN CAMO TIGHT （ブラック）"
       ]
     },
     {
@@ -23853,72 +23769,15 @@
   ],
   "groups": [
     {
-      "englishKey": "CHARGE RUN",
-      "main": {
-        "name": "チャージ ラン / CHARGE RUN （ホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042723_1_l.jpg",
-        "productNumber": "RE1759BW042723",
-        "brandItemNumber": "163447 100264258 色 ホワイト（100264258）",
-        "season": "2026年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042723/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "CHARGE RUN",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "チャージ ラン / CHARGE RUN （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041740_1_l.jpg",
-          "productNumber": "RE1759BW041740",
-          "brandItemNumber": "162130 100262372 色 ブラック（100262372）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041740/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "CHARGE RUN",
-          "relatedNames": []
-        },
-        {
-          "name": "チャージ ラン / CHARGE RUN （ダークグレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041941_1_l.jpg",
-          "productNumber": "RE1759BM041941",
-          "brandItemNumber": "162129 100262370 色 ダークグレー（100262370）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041941/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "CHARGE RUN",
-          "relatedNames": []
-        },
-        {
-          "name": "チャージ ラン / CHARGE RUN （ライトグレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM041944_1_l.jpg",
-          "productNumber": "RE1759BM041944",
-          "brandItemNumber": "162129 100262368 色 ライトグレー（100262368）",
-          "season": "2026年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM041944/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "CHARGE RUN",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
       "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
       "main": {
-        "name": "ドラゴンクエスト Ⅹ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅹ x INSTAPUMP FURY 94 （ベージュ/レッド）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043635_1_l.jpg",
-        "productNumber": "RE1759BU043635",
-        "brandItemNumber": "179520 100290598 色 Ⅹ/ベージュレッド（100290598）",
+        "name": "ドラゴンクエスト Ⅰ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅰ x INSTAPUMP FURY 94 （ネイビー/オレンジ）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043636_1_l.jpg",
+        "productNumber": "RE1759BU043636",
+        "brandItemNumber": "179520 100290576 色 Ⅰ/ネイビーオレンジ（100290576）",
         "season": "2026年 秋冬",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043635/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043636/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -23926,7 +23785,7 @@
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-          "ドラゴンクエスト Ⅹ x ヴィンテージTシャツ / DRAGON QUEST Ⅹ x VINTAGE TEE （ブラック/レッド）"
+          "ドラゴンクエスト Ⅰ x ヴィンテージTシャツ / DRAGON QUEST Ⅰ x VINTAGE TEE （ブラック/オレンジ）"
         ]
       },
       "related": [
@@ -24003,13 +23862,13 @@
           ]
         },
         {
-          "name": "ドラゴンクエスト Ⅰ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅰ x INSTAPUMP FURY 94 （ネイビー/オレンジ）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043636_1_l.jpg",
-          "productNumber": "RE1759BU043636",
-          "brandItemNumber": "179520 100290576 色 Ⅰ/ネイビーオレンジ（100290576）",
+          "name": "ドラゴンクエスト Ⅹ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅹ x INSTAPUMP FURY 94 （ベージュ/レッド）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043635_1_l.jpg",
+          "productNumber": "RE1759BU043635",
+          "brandItemNumber": "179520 100290598 色 Ⅹ/ベージュレッド（100290598）",
           "season": "2026年 秋冬",
           "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043636/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043635/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -24017,7 +23876,7 @@
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-            "ドラゴンクエスト Ⅰ x ヴィンテージTシャツ / DRAGON QUEST Ⅰ x VINTAGE TEE （ブラック/オレンジ）"
+            "ドラゴンクエスト Ⅹ x ヴィンテージTシャツ / DRAGON QUEST Ⅹ x VINTAGE TEE （ブラック/レッド）"
           ]
         },
         {
@@ -24095,7 +23954,7 @@
       ]
     }
   ],
-  "newCount": 2,
+  "newCount": 1,
   "displayedMainProductNumbers": [
     "RE1759BC14839",
     "RE1759BC15740",
@@ -25640,7 +25499,8 @@
     "RE1759BM33414",
     "RE1759BU043634",
     "RE1759BW042723",
-    "RE1759BU043635"
+    "RE1759BU043635",
+    "RE1759BU043636"
   ],
-  "scanned": 2061
+  "scanned": 2056
 }

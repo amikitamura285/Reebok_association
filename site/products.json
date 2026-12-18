@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:55:17.836Z",
+  "updatedAt": "2026-12-18T22:53:22.975Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -2688,19 +2688,33 @@
       "englishKey": "CLASSIC LEATHER",
       "main": {
         "name": "クラシックレザー / CLASSIC LEATHER （コアブラック）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043111_1_l.jpg",
-        "productNumber": "RE1759BU043111",
-        "brandItemNumber": "107421 100008493 色 コアブラック（100008493）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043110_1_l.jpg",
+        "productNumber": "RE1759BU043110",
+        "brandItemNumber": "107421 100008494 色 コアブラック（100008494）",
         "season": "2026年 秋冬",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043111/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043110/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "CLASSIC LEATHER",
-        "globalUrl": "https://www.reebok.eu/en-lt/products/classic-leather-unisex-sneaker-100008493-1076",
+        "globalUrl": "https://www.reebok.eu/en-lt/products/classic-leather-unisex-sneaker-100008494-1077",
         "globalSlug": "classic-leather-unisex-sneaker"
       },
       "related": [
+        {
+          "name": "クラシックレザー / CLASSIC LEATHER （コアブラック）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043111_1_l.jpg",
+          "productNumber": "RE1759BU043111",
+          "brandItemNumber": "107421 100008493 色 コアブラック（100008493）",
+          "season": "2026年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043111/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "CLASSIC LEATHER",
+          "globalUrl": "https://www.reebok.eu/en-lt/products/classic-leather-unisex-sneaker-100008493-1076",
+          "globalSlug": "classic-leather-unisex-sneaker"
+        },
         {
           "name": "クラシックレザー / CLASSIC LEATHER （フットウェアホワイト）",
           "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043112_1_l.jpg",
@@ -3013,7 +3027,7 @@
     }
   ],
   "codeGroups": [],
-  "globalScanned": 1415,
+  "globalScanned": 1429,
   "products": [
     {
       "name": "クラシックレザー / CLASSIC LEATHER （フットウェアホワイト）",
@@ -22589,6 +22603,32 @@
       ]
     },
     {
+      "name": "フォルテ ラウンジャー / FORTE LOUNGER （ブラック）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM043824_1_l.jpg",
+      "productNumber": "RE1759BM043824",
+      "brandItemNumber": "170195 100278198 色 ブラック（100278198）",
+      "season": "2027年 春夏",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM043824/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "FORTE LOUNGER",
+      "relatedNames": []
+    },
+    {
+      "name": "フォルテ ラウンジャー / FORTE LOUNGER （チョーク）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW044002_1_l.jpg",
+      "productNumber": "RE1759BW044002",
+      "brandItemNumber": "175927 100286578 色 チョーク（100286578）",
+      "season": "2027年 春夏",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW044002/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "FORTE LOUNGER",
+      "relatedNames": []
+    },
+    {
       "name": "SHISHIMAI ヴィンテージ Tシャツ【日本限定モデル】 （ダークブラック）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU044296_1_l.jpg",
       "productNumber": "RE1759EU044296",
@@ -22919,13 +22959,13 @@
     {
       "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
       "main": {
-        "name": "ドラゴンクエスト Ⅸ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅸ x INSTAPUMP FURY 94 （ホワイト/アイボリー）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043637_1_l.jpg",
-        "productNumber": "RE1759BU043637",
-        "brandItemNumber": "179520 100290597 色 Ⅸ/ホワイトアイボリー（100290597）",
+        "name": "ドラゴンクエスト Ⅵ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅵ x INSTAPUMP FURY 94 （ブラウン/ブルー）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043638_1_l.jpg",
+        "productNumber": "RE1759BU043638",
+        "brandItemNumber": "179520 100290586 色 Ⅵ/ブラウンブルー（100290586）",
         "season": "2026年 秋冬",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043637/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043638/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -22933,7 +22973,7 @@
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
           "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-          "ドラゴンクエスト Ⅸ x ヴィンテージTシャツ / DRAGON QUEST Ⅸ x VINTAGE TEE （ブラック/ホワイト）"
+          "ドラゴンクエスト Ⅵ x ヴィンテージTシャツ / DRAGON QUEST Ⅵ x VINTAGE TEE （ブラック/ブラウン）"
         ]
       },
       "related": [
@@ -23046,13 +23086,13 @@
           ]
         },
         {
-          "name": "ドラゴンクエスト Ⅵ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅵ x INSTAPUMP FURY 94 （ブラウン/ブルー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043638_1_l.jpg",
-          "productNumber": "RE1759BU043638",
-          "brandItemNumber": "179520 100290586 色 Ⅵ/ブラウンブルー（100290586）",
+          "name": "ドラゴンクエスト Ⅸ x インスタ ポンプフューリー94 / DRAGON QUEST Ⅸ x INSTAPUMP FURY 94 （ホワイト/アイボリー）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043637_1_l.jpg",
+          "productNumber": "RE1759BU043637",
+          "brandItemNumber": "179520 100290597 色 Ⅸ/ホワイトアイボリー（100290597）",
           "season": "2026年 秋冬",
           "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043638/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043637/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "X DRAGON QUEST X INSTAPUMP FURY 94",
@@ -23060,7 +23100,7 @@
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ベージュ）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （ライトブルー）",
             "ドラゴンクエスト カラーコンビネーション トラックジャケット / DRAGON QUEST Color Combination Track Jacket （グレー）",
-            "ドラゴンクエスト Ⅵ x ヴィンテージTシャツ / DRAGON QUEST Ⅵ x VINTAGE TEE （ブラック/ブラウン）"
+            "ドラゴンクエスト Ⅸ x ヴィンテージTシャツ / DRAGON QUEST Ⅸ x VINTAGE TEE （ブラック/ホワイト）"
           ]
         },
         {
@@ -23100,9 +23140,40 @@
           ]
         }
       ]
+    },
+    {
+      "englishKey": "FORTE LOUNGER",
+      "main": {
+        "name": "フォルテ ラウンジャー / FORTE LOUNGER （ブラック）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM043824_1_l.jpg",
+        "productNumber": "RE1759BM043824",
+        "brandItemNumber": "170195 100278198 色 ブラック（100278198）",
+        "season": "2027年 春夏",
+        "brandItemFirstDigit": "1",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM043824/",
+        "brandCode": "RE1759",
+        "brandName": "REEBOK",
+        "englishKey": "FORTE LOUNGER",
+        "relatedNames": []
+      },
+      "related": [
+        {
+          "name": "フォルテ ラウンジャー / FORTE LOUNGER （チョーク）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW044002_1_l.jpg",
+          "productNumber": "RE1759BW044002",
+          "brandItemNumber": "175927 100286578 色 チョーク（100286578）",
+          "season": "2027年 春夏",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW044002/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "FORTE LOUNGER",
+          "relatedNames": []
+        }
+      ]
     }
   ],
-  "newCount": 1,
+  "newCount": 2,
   "displayedMainProductNumbers": [
     "RE1759BC14839",
     "RE1759BC15740",
@@ -24649,7 +24720,9 @@
     "RE1759BW042723",
     "RE1759BU043635",
     "RE1759BU043636",
-    "RE1759BU043637"
+    "RE1759BU043637",
+    "RE1759BU043638",
+    "RE1759BM043824"
   ],
-  "scanned": 2054
+  "scanned": 2058
 }

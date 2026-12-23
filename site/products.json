@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:56:27.500Z",
+  "updatedAt": "2026-12-23T23:55:25.200Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -46,6 +46,40 @@
           "englishKey": "COURT ADVANCE",
           "globalUrl": "https://www.reebok.eu/en-lt/products/reebok-court-advance-unisex-sneaker-100010619-1057",
           "globalSlug": "reebok-court-advance-unisex-sneaker"
+        }
+      ]
+    },
+    {
+      "globalSlug": "reebok-glide-unisex-sneaker",
+      "englishKey": "GLIDE SA",
+      "main": {
+        "name": "グライド / GLIDE SA （コアブラック）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU33209_1_l.jpg",
+        "productNumber": "RE1759BU33209",
+        "brandItemNumber": "107084 100010028 色 コアブラック（100010028）",
+        "season": "2026年 秋冬",
+        "brandItemFirstDigit": "1",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU33209/",
+        "brandCode": "RE1759",
+        "brandName": "REEBOK",
+        "englishKey": "GLIDE SA",
+        "globalUrl": "https://www.reebok.eu/en-lt/products/reebok-glide-unisex-sneaker-100010028-1057",
+        "globalSlug": "reebok-glide-unisex-sneaker"
+      },
+      "related": [
+        {
+          "name": "グライド / GLIDE SA （フットウェアホワイト）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU33210_1_l.jpg",
+          "productNumber": "RE1759BU33210",
+          "brandItemNumber": "107084 100010029 色 フットウェアホワイト（100010029）",
+          "season": "2026年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU33210/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "GLIDE SA",
+          "globalUrl": "https://www.reebok.eu/en-lt/products/reebok-glide-unisex-sneaker-100010029-1092",
+          "globalSlug": "reebok-glide-unisex-sneaker"
         }
       ]
     },
@@ -1272,6 +1306,40 @@
       ]
     },
     {
+      "globalSlug": "freestyle-lo-womens-trainers",
+      "englishKey": "FS LO",
+      "main": {
+        "name": "フリースタイル ロー / FS LO （チョーク）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041945_1_l.jpg",
+        "productNumber": "RE1759BW041945",
+        "brandItemNumber": "155954 100256054 色 チョーク（100256054）",
+        "season": "2026年 秋冬",
+        "brandItemFirstDigit": "1",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041945/",
+        "brandCode": "RE1759",
+        "brandName": "REEBOK",
+        "englishKey": "FS LO",
+        "globalUrl": "https://www.reebok.eu/en-gb/products/freestyle-lo-womens-trainers-100256054-4381",
+        "globalSlug": "freestyle-lo-womens-trainers"
+      },
+      "related": [
+        {
+          "name": "フリースタイル ロー / FS LO （チョーク/シルバー）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042610_1_l.jpg",
+          "productNumber": "RE1759BW042610",
+          "brandItemNumber": "167963 100272225 色 チョーク/シルバー（100272225）",
+          "season": "2026年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042610/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "FS LO",
+          "globalUrl": "https://www.reebok.eu/en-lt/products/freestyle-lo-womens-trainers-100272225-272225",
+          "globalSlug": "freestyle-lo-womens-trainers"
+        }
+      ]
+    },
+    {
       "globalSlug": "zig-kinetica-3-5-edge-running-shoes",
       "englishKey": "ZIG KINETICA 3 EDGE",
       "main": {
@@ -2106,6 +2174,40 @@
           "englishKey": "DMX DMX SERIES 3000",
           "globalUrl": "https://www.reebok.eu/en-lt/products/dmx-series-3000-walking-shoes-100263684-263684",
           "globalSlug": "dmx-series-3000-walking-shoes"
+        }
+      ]
+    },
+    {
+      "globalSlug": "court-lxs-mens-trainers",
+      "englishKey": "LXS COURT LXS",
+      "main": {
+        "name": "コート LXS / COURT LXS （チョーク/グリーン）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042508_1_l.jpg",
+        "productNumber": "RE1759BM042508",
+        "brandItemNumber": "167702 100271469 色 チョーク/グリーン（100271469）",
+        "season": "2026年 秋冬",
+        "brandItemFirstDigit": "1",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042508/",
+        "brandCode": "RE1759",
+        "brandName": "REEBOK",
+        "englishKey": "LXS COURT LXS",
+        "globalUrl": "https://www.reebok.eu/en-gb/products/court-lxs-mens-trainers-100271469-271469",
+        "globalSlug": "court-lxs-mens-trainers"
+      },
+      "related": [
+        {
+          "name": "コート LXS / COURT LXS （ホワイト）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042512_1_l.jpg",
+          "productNumber": "RE1759BM042512",
+          "brandItemNumber": "167702 100271467 色 ホワイト（100271467）",
+          "season": "2026年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042512/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "LXS COURT LXS",
+          "globalUrl": "https://www.reebok.eu/en-gb/products/court-lxs-mens-trainers-100271467-271467",
+          "globalSlug": "court-lxs-mens-trainers"
         }
       ]
     },
@@ -2959,7 +3061,7 @@
     }
   ],
   "codeGroups": [],
-  "globalScanned": 1428,
+  "globalScanned": 1470,
   "products": [
     {
       "name": "クラシックレザー / CLASSIC LEATHER （フットウェアホワイト）",
@@ -19590,6 +19692,19 @@
       "relatedNames": []
     },
     {
+      "name": "エネルゲン ラン 4 / ENERGEN RUN 4 SA （ブラック）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042897_1_l.jpg",
+      "productNumber": "RE1759BW042897",
+      "brandItemNumber": "118746 100271465 色 ブラック（100271465）",
+      "season": "2026年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW042897/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "ENERGEN RUN 4 SA",
+      "relatedNames": []
+    },
+    {
       "name": "エネルゲン ラン 4 / ENERGEN RUN 4 SA （ブラック/ピンク）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW042898_1_l.jpg",
       "productNumber": "RE1759BW042898",
@@ -19860,6 +19975,32 @@
       "brandCode": "RE1759",
       "brandName": "REEBOK",
       "englishKey": "HAMMER STREET",
+      "relatedNames": []
+    },
+    {
+      "name": "クラッシック トラックショート ハーフジップ / CLASIC TRACK SHORT HALF-ZIP （ホワイト）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU043017_1_l.jpg",
+      "productNumber": "RE1759EU043017",
+      "brandItemNumber": "A6553RS WHITE 色 ホワイト（WHITE）",
+      "season": "2025年 秋冬",
+      "brandItemFirstDigit": "6",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU043017/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "CLASIC TRACK SHORT HALF ZIP",
+      "relatedNames": []
+    },
+    {
+      "name": "クラッシック トラックショート ハーフジップ / CLASIC TRACK SHORT HALF-ZIP （ネイビー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU043018_1_l.jpg",
+      "productNumber": "RE1759EU043018",
+      "brandItemNumber": "A6553RS NAVY 色 ネイビー（NAVY）",
+      "season": "2025年 秋冬",
+      "brandItemFirstDigit": "6",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU043018/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "CLASIC TRACK SHORT HALF ZIP",
       "relatedNames": []
     },
     {
@@ -24352,5 +24493,5 @@
     "RE1759BU043640",
     "RE1759BU041149"
   ],
-  "scanned": 2045
+  "scanned": 2044
 }

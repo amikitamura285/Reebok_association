@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:55:25.200Z",
+  "updatedAt": "2026-12-24T23:36:31.321Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -128,6 +128,40 @@
           "englishKey": "CLASSIC NYLON",
           "globalUrl": "https://www.reebok.eu/en-lt/products/classic-nylon-mens-sneaker-100009273-1086",
           "globalSlug": "classic-nylon-mens-sneaker"
+        }
+      ]
+    },
+    {
+      "globalSlug": "reebok-court-clean-unisex-sneaker",
+      "englishKey": "COURT CLEAN",
+      "main": {
+        "name": "コート クリーン / COURT CLEAN （ホワイト）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU37717_1_l.jpg",
+        "productNumber": "RE1759BU37717",
+        "brandItemNumber": "112771 100074369 色 ホワイト（100074369）",
+        "season": "2026年 秋冬",
+        "brandItemFirstDigit": "1",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU37717/",
+        "brandCode": "RE1759",
+        "brandName": "REEBOK",
+        "englishKey": "COURT CLEAN",
+        "globalUrl": "https://www.reebok.eu/en-lt/products/reebok-court-clean-unisex-sneaker-100074369-1507",
+        "globalSlug": "reebok-court-clean-unisex-sneaker"
+      },
+      "related": [
+        {
+          "name": "コート クリーン / COURT CLEAN （ブラック）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU37721_1_l.jpg",
+          "productNumber": "RE1759BU37721",
+          "brandItemNumber": "112771 100074370 色 ブラック（100074370）",
+          "season": "2026年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU37721/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "COURT CLEAN",
+          "globalUrl": "https://www.reebok.eu/en-lt/products/reebok-court-clean-unisex-sneaker-100074370-1508",
+          "globalSlug": "reebok-court-clean-unisex-sneaker"
         }
       ]
     },
@@ -1319,7 +1353,7 @@
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "FS LO",
-        "globalUrl": "https://www.reebok.eu/en-gb/products/freestyle-lo-womens-trainers-100256054-4381",
+        "globalUrl": "https://www.reebok.eu/en-lt/products/freestyle-lo-womens-trainers-100256054-4381",
         "globalSlug": "freestyle-lo-womens-trainers"
       },
       "related": [
@@ -2191,10 +2225,24 @@
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "LXS COURT LXS",
-        "globalUrl": "https://www.reebok.eu/en-gb/products/court-lxs-mens-trainers-100271469-271469",
+        "globalUrl": "https://www.reebok.eu/en-lt/products/court-lxs-mens-trainers-100271469-271469",
         "globalSlug": "court-lxs-mens-trainers"
       },
       "related": [
+        {
+          "name": "コート LXS / COURT LXS （ブラック/ホワイト）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042510_1_l.jpg",
+          "productNumber": "RE1759BM042510",
+          "brandItemNumber": "167702 100271468 色 ブラック/ホワイト（100271468）",
+          "season": "2026年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM042510/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "LXS COURT LXS",
+          "globalUrl": "https://www.reebok.eu/en-lt/products/court-lxs-mens-trainers-100271468-271468",
+          "globalSlug": "court-lxs-mens-trainers"
+        },
         {
           "name": "コート LXS / COURT LXS （ホワイト）",
           "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM042512_1_l.jpg",
@@ -2206,7 +2254,7 @@
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "LXS COURT LXS",
-          "globalUrl": "https://www.reebok.eu/en-gb/products/court-lxs-mens-trainers-100271467-271467",
+          "globalUrl": "https://www.reebok.eu/en-lt/products/court-lxs-mens-trainers-100271467-271467",
           "globalSlug": "court-lxs-mens-trainers"
         }
       ]
@@ -3061,7 +3109,7 @@
     }
   ],
   "codeGroups": [],
-  "globalScanned": 1470,
+  "globalScanned": 1479,
   "products": [
     {
       "name": "クラシックレザー / CLASSIC LEATHER （フットウェアホワイト）",
@@ -5974,6 +6022,32 @@
       "brandCode": "RE1759",
       "brandName": "REEBOK",
       "englishKey": "CLASSIC NYLON",
+      "relatedNames": []
+    },
+    {
+      "name": "コート クリーン / COURT CLEAN （ホワイト）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU37717_1_l.jpg",
+      "productNumber": "RE1759BU37717",
+      "brandItemNumber": "112771 100074369 色 ホワイト（100074369）",
+      "season": "2026年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU37717/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "COURT CLEAN",
+      "relatedNames": []
+    },
+    {
+      "name": "コート クリーン / COURT CLEAN （ブラック）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU37721_1_l.jpg",
+      "productNumber": "RE1759BU37721",
+      "brandItemNumber": "112771 100074370 色 ブラック（100074370）",
+      "season": "2026年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU37721/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "COURT CLEAN",
       "relatedNames": []
     },
     {
@@ -20860,10 +20934,10 @@
       "relatedNames": []
     },
     {
-      "name": "クラシック トラックパンツ / CL F FR TRACKPANT （ブラック）",
+      "name": "クラシック トラックパンツ / CL F FR TRACKPANT （グレー）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM043198_1_l.jpg",
       "productNumber": "RE1759EM043198",
-      "brandItemNumber": "151880 100270642 色 ブラック（100270642）",
+      "brandItemNumber": "151880 100270642 色 グレー（100270642）",
       "season": "2026年 秋冬",
       "brandItemFirstDigit": "1",
       "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM043198/",
@@ -20871,7 +20945,7 @@
       "brandName": "REEBOK",
       "englishKey": "CL F FR TRACKPANT",
       "relatedNames": [
-        "クラシック トラックトップ / CL F FR TRACKTOP （ブラック）"
+        "クラシック トラックトップ / CL F FR TRACKTOP （グレー）"
       ]
     },
     {
@@ -21486,10 +21560,10 @@
       "relatedNames": []
     },
     {
-      "name": "クラシック トラックトップ / CL F FR TRACKTOP （ブラック）",
+      "name": "クラシック トラックトップ / CL F FR TRACKTOP （グレー）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM043361_1_l.jpg",
       "productNumber": "RE1759EM043361",
-      "brandItemNumber": "151878 100270636 色 ブラック（100270636）",
+      "brandItemNumber": "151878 100270636 色 グレー（100270636）",
       "season": "2026年 秋冬",
       "brandItemFirstDigit": "1",
       "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM043361/",
@@ -21497,7 +21571,7 @@
       "brandName": "REEBOK",
       "englishKey": "CL F FR TRACKTOP",
       "relatedNames": [
-        "クラシック トラックパンツ / CL F FR TRACKPANT （ブラック）",
+        "クラシック トラックパンツ / CL F FR TRACKPANT （グレー）",
         "クラシックス ベクター トラックパンツ / CL F FR TRACKPANT （ブラック）"
       ]
     },
@@ -22937,8 +23011,40 @@
       "relatedNames": []
     }
   ],
-  "groups": [],
-  "newCount": 0,
+  "groups": [
+    {
+      "englishKey": "COURT CLEAN",
+      "main": {
+        "name": "コート クリーン / COURT CLEAN （ホワイト）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU37717_1_l.jpg",
+        "productNumber": "RE1759BU37717",
+        "brandItemNumber": "112771 100074369 色 ホワイト（100074369）",
+        "season": "2026年 秋冬",
+        "brandItemFirstDigit": "1",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU37717/",
+        "brandCode": "RE1759",
+        "brandName": "REEBOK",
+        "englishKey": "COURT CLEAN",
+        "relatedNames": []
+      },
+      "related": [
+        {
+          "name": "コート クリーン / COURT CLEAN （ブラック）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU37721_1_l.jpg",
+          "productNumber": "RE1759BU37721",
+          "brandItemNumber": "112771 100074370 色 ブラック（100074370）",
+          "season": "2026年 秋冬",
+          "brandItemFirstDigit": "1",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU37721/",
+          "brandCode": "RE1759",
+          "brandName": "REEBOK",
+          "englishKey": "COURT CLEAN",
+          "relatedNames": []
+        }
+      ]
+    }
+  ],
+  "newCount": 1,
   "displayedMainProductNumbers": [
     "RE1759BC14839",
     "RE1759BC15740",
@@ -24491,7 +24597,8 @@
     "RE1759BU043639",
     "RE1759BW044002",
     "RE1759BU043640",
-    "RE1759BU041149"
+    "RE1759BU041149",
+    "RE1759BU37717"
   ],
-  "scanned": 2044
+  "scanned": 2045
 }

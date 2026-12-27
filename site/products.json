@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:53:47.873Z",
+  "updatedAt": "2026-12-27T23:03:10.196Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -5574,19 +5574,6 @@
       "relatedNames": []
     },
     {
-      "name": "フリース パンツ / CL RBK ND OH FLEECE PANT （ノンダイド）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33793_1_l.jpg",
-      "productNumber": "RE1759EW33793",
-      "brandItemNumber": "102342 100030899 色 ノンダイド（100030899）",
-      "season": "2023年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33793/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "CL RBK ND OH FLEECE PANT",
-      "relatedNames": []
-    },
-    {
       "name": "モダン カモ スウェット / RI Modern Camo OTH Sweat （ブラック）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM33794_1_l.jpg",
       "productNumber": "RE1759EM33794",
@@ -10106,19 +10093,6 @@
       "season": "2026年 春夏",
       "brandItemFirstDigit": "1",
       "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041043/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "VERSE",
-      "relatedNames": []
-    },
-    {
-      "name": "ヴァース / VERSE （グレー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW041711_1_l.jpg",
-      "productNumber": "RE1759BW041711",
-      "brandItemNumber": "151406 100257647 色 グレー（100257647）",
-      "season": "2026年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW041711/",
       "brandCode": "RE1759",
       "brandName": "REEBOK",
       "englishKey": "VERSE",
@@ -23225,139 +23199,8 @@
       "relatedNames": []
     }
   ],
-  "groups": [
-    {
-      "englishKey": "CL VECTOR TRACKPANT",
-      "main": {
-        "name": "クラシック ベクター トラックパンツ / CL VECTOR TRACKPANT（ベクターネイビー）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM22282_1_l.jpg",
-        "productNumber": "RE1759EM22282",
-        "brandItemNumber": "100945 100031181 色 ベクターネイビー（100031181）",
-        "season": "2023年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM22282/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "CL VECTOR TRACKPANT",
-        "relatedNames": [
-          "クラシック ベクター トラックトップ / CL VECTOR TRACKTOP（ベクターネイビー）"
-        ]
-      },
-      "related": [
-        {
-          "name": "クラシック ベクター トラックパンツ / CL VECTOR TRACKPANT（ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM22281_1_l.jpg",
-          "productNumber": "RE1759EM22281",
-          "brandItemNumber": "100945 100031184 色 ブラック（100031184）",
-          "season": "2023年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM22281/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "CL VECTOR TRACKPANT",
-          "relatedNames": [
-            "クラシック ベクター トラックトップ / CL VECTOR TRACKTOP（ブラック）"
-          ]
-        }
-      ]
-    },
-    {
-      "englishKey": "RI LEFT CHEST LOGO HOOD",
-      "main": {
-        "name": "レフト チェスト ロゴ フーディー / RI Left Chest Logo Hood （ベクターネイビー）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM33496_1_l.jpg",
-        "productNumber": "RE1759EM33496",
-        "brandItemNumber": "102483 100031696 色 ベクターネイビー（100031696）",
-        "season": "2023年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM33496/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "RI LEFT CHEST LOGO HOOD",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "レフト チェスト ロゴ フーディー / RI Left Chest Logo Hood （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM33494_1_l.jpg",
-          "productNumber": "RE1759EM33494",
-          "brandItemNumber": "102483 100031694 色 ブラック（100031694）",
-          "season": "2023年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM33494/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "RI LEFT CHEST LOGO HOOD",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
-      "englishKey": "CLASSIC AE CREW SEWAT",
-      "main": {
-        "name": "クラシック クルー スウェット / CLASSIC AE CREW SEWAT （ブラック）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU33540_1_l.jpg",
-        "productNumber": "RE1759EU33540",
-        "brandItemNumber": "102115 100034602 色 ブラック（100034602）",
-        "season": "2023年 秋冬",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU33540/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "CLASSIC AE CREW SEWAT",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "クラシック クルー スウェット / CLASSIC AE CREW SEWAT （ミディアムグレーヘザー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EU33535_1_l.jpg",
-          "productNumber": "RE1759EU33535",
-          "brandItemNumber": "102115 100036885 色 ミディアムグレーヘザー（100036885）",
-          "season": "2023年 秋冬",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759EU33535/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "CLASSIC AE CREW SEWAT",
-          "relatedNames": [
-            "クラシック パンツ / CLASSIC AE PANT （ミディアムグレーヘザー）"
-          ]
-        }
-      ]
-    },
-    {
-      "englishKey": "STR ZIG DYNAMICA STR SA",
-      "main": {
-        "name": "ジグ ダイナミカ STR / ZIG DYNAMICA STR SA （ホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU040977_1_l.jpg",
-        "productNumber": "RE1759BU040977",
-        "brandItemNumber": "112811 100220468 色 ホワイト（100220468）",
-        "season": "2025年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU040977/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "STR ZIG DYNAMICA STR SA",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "ジグ ダイナミカ STR / ZIG DYNAMICA STR SA （ブラック）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU040976_1_l.jpg",
-          "productNumber": "RE1759BU040976",
-          "brandItemNumber": "112811 100209532 色 ブラック（100209532）",
-          "season": "2025年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU040976/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "STR ZIG DYNAMICA STR SA",
-          "relatedNames": []
-        }
-      ]
-    }
-  ],
-  "newCount": 4,
+  "groups": [],
+  "newCount": 0,
   "displayedMainProductNumbers": [
     "RE1759BC14839",
     "RE1759BC15740",
@@ -24923,5 +24766,5 @@
     "RE1759EU33540",
     "RE1759BU040977"
   ],
-  "scanned": 2068
+  "scanned": 2065
 }

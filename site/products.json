@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:03:10.196Z",
+  "updatedAt": "2026-12-29T02:25:07.843Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -3296,8 +3296,6 @@
       "brandName": "REEBOK",
       "englishKey": "INSTAPUMP FURY 95",
       "relatedNames": [
-        "Tシャツ / CL VAR TEE（チョーク）",
-        "インスタ ポンプフューリー サンダル ジップ / INSTAPUMP FURY SANDAL ZIP （ブラックホワイト）",
         "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ホワイト）"
       ]
     },
@@ -3313,54 +3311,7 @@
       "brandName": "REEBOK",
       "englishKey": "INSTAPUMP FURY 95",
       "relatedNames": [
-        "バスケットボール ポンプ グラフィック Tシャツ / BB PUMP GRAPHIC TEE （チョーク）",
-        "クラシック バスケットボール フェーム Tシャツ / CLASSIC BASKETBALL FAME TEE （ホワイト）",
-        "インスタ ポンプフューリー サンダル ジップ / INSTAPUMP FURY SANDAL ZIP （ブラックホワイト）",
-        "インスタ ポンプフューリー サンダル ジップ / INSTAPUMP FURY SANDAL ZIP （ムーンストーン）",
         "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （チョーク）"
-      ]
-    },
-    {
-      "name": "レーサー ブラ / LUX RACER BRA - CB（ブラック）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20634_1_l.jpg",
-      "productNumber": "RE1759EW20634",
-      "brandItemNumber": "WI079 HS4764 色 ブラック（HS4764）",
-      "season": "2023年 春夏",
-      "brandItemFirstDigit": "0",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20634/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX RACER BRA CB",
-      "relatedNames": []
-    },
-    {
-      "name": "レーサー ブラ / LUX RACER BRA - CB（スティーリーブルー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20635_1_l.jpg",
-      "productNumber": "RE1759EW20635",
-      "brandItemNumber": "WI079 HS4763 色 スティーリーブルー（HS4763）",
-      "season": "2023年 春夏",
-      "brandItemFirstDigit": "0",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20635/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX RACER BRA CB",
-      "relatedNames": [
-        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （スティーリーブルー）"
-      ]
-    },
-    {
-      "name": "レーサー ブラ / LUX RACER BRA - CB（タープ）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20636_1_l.jpg",
-      "productNumber": "RE1759EW20636",
-      "brandItemNumber": "WI079 HS7790 色 タープ（HS7790）",
-      "season": "2023年 春夏",
-      "brandItemFirstDigit": "0",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20636/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX RACER BRA CB",
-      "relatedNames": [
-        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （タープ）"
       ]
     },
     {
@@ -4959,51 +4910,6 @@
       ]
     },
     {
-      "name": "ラックス レーサー パデッド ブラ カラーブロックド / LUX RACER PADDED BRA COLORBLOCKED （セドナローズ）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33473_1_l.jpg",
-      "productNumber": "RE1759EW33473",
-      "brandItemNumber": "110781 100035442 色 セドナローズ（100035442）",
-      "season": "2023年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33473/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX RACER PADDED BRA COLORBLOCKED",
-      "relatedNames": [
-        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （セドナローズ）"
-      ]
-    },
-    {
-      "name": "ラックス レーサー パデッド ブラ カラーブロックド / LUX RACER PADDED BRA COLORBLOCKED （ブラウン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33474_1_l.jpg",
-      "productNumber": "RE1759EW33474",
-      "brandItemNumber": "110781 100035439 色 ブラウン（100035439）",
-      "season": "2023年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33474/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX RACER PADDED BRA COLORBLOCKED",
-      "relatedNames": [
-        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （グラウト）"
-      ]
-    },
-    {
-      "name": "ラックス レーサー パデッド ブラ カラーブロックド / LUX RACER PADDED BRA COLORBLOCKED （ブラック／ベクターブルー）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33475_1_l.jpg",
-      "productNumber": "RE1759EW33475",
-      "brandItemNumber": "110781 100035437 色 ブラック／ベクターブルー（100035437）",
-      "season": "2023年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33475/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "LUX RACER PADDED BRA COLORBLOCKED",
-      "relatedNames": [
-        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （ブラック）"
-      ]
-    },
-    {
       "name": "モダン サファリ ブラレット / MODERN SAFARI BRALETTE （ベクターネイビー）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33477_1_l.jpg",
       "productNumber": "RE1759EW33477",
@@ -6439,9 +6345,7 @@
       "englishKey": "INSTAPUMP FURY SANDAL ZIP",
       "relatedNames": [
         "クラシック ビッグ ロゴ Tシャツ / CLASSIC AE BIG LOGO TEE （コールドグレー）",
-        "クラシック バスケットボール フェーム Tシャツ / CLASSIC BASKETBALL FAME TEE （ホワイト）",
-        "インスタ ポンプフューリー 95 / INSTAPUMP FURY 95 （コアブラック）",
-        "インスタ ポンプフューリー 95 / INSTAPUMP FURY 95 （ボーン）"
+        "クラシック バスケットボール フェーム Tシャツ / CLASSIC BASKETBALL FAME TEE （ホワイト）"
       ]
     },
     {
@@ -6457,9 +6361,7 @@
       "englishKey": "INSTAPUMP FURY SANDAL ZIP",
       "relatedNames": [
         "クラシック ベクター ショートスリーブ Tシャツ / CLASSIC BV SHORT SLEEVE TEE（ブラック）",
-        "バスケットボール アート グラフィック Tシャツ / BB ATR GRAPHIC TEE （ホワイト）",
-        "インスタ ポンプフューリー 95 / INSTAPUMP FURY 95 （コアブラック）",
-        "インスタ ポンプフューリー 95 / INSTAPUMP FURY 95 （フットウェアホワイト）"
+        "バスケットボール アート グラフィック Tシャツ / BB ATR GRAPHIC TEE （ホワイト）"
       ]
     },
     {
@@ -24766,5 +24668,5 @@
     "RE1759EU33540",
     "RE1759BU040977"
   ],
-  "scanned": 2065
+  "scanned": 2063
 }

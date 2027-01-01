@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:33:53.552Z",
+  "updatedAt": "2027-01-01T00:14:56.139Z",
   "globalGroups": [
     {
       "globalSlug": "reebok-court-advance-unisex-sneaker",
@@ -3315,6 +3315,49 @@
       ]
     },
     {
+      "name": "レーサー ブラ / LUX RACER BRA - CB（ブラック）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20634_1_l.jpg",
+      "productNumber": "RE1759EW20634",
+      "brandItemNumber": "WI079 HS4764 色 ブラック（HS4764）",
+      "season": "2023年 春夏",
+      "brandItemFirstDigit": "0",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20634/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX RACER BRA CB",
+      "relatedNames": []
+    },
+    {
+      "name": "レーサー ブラ / LUX RACER BRA - CB（スティーリーブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20635_1_l.jpg",
+      "productNumber": "RE1759EW20635",
+      "brandItemNumber": "WI079 HS4763 色 スティーリーブルー（HS4763）",
+      "season": "2023年 春夏",
+      "brandItemFirstDigit": "0",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20635/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX RACER BRA CB",
+      "relatedNames": [
+        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （スティーリーブルー）"
+      ]
+    },
+    {
+      "name": "レーサー ブラ / LUX RACER BRA - CB（タープ）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20636_1_l.jpg",
+      "productNumber": "RE1759EW20636",
+      "brandItemNumber": "WI079 HS7790 色 タープ（HS7790）",
+      "season": "2023年 春夏",
+      "brandItemFirstDigit": "0",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW20636/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX RACER BRA CB",
+      "relatedNames": [
+        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （タープ）"
+      ]
+    },
+    {
       "name": "ストラップ スポーツブラ / Lux Strappy Bra AOP（ブラック）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW20784_1_l.jpg",
       "productNumber": "RE1759EW20784",
@@ -4877,6 +4920,51 @@
       "englishKey": "ID ID TRAIN PRINTED SPORTS BRA",
       "relatedNames": [
         "ID トレイン タイト レギンス / ID Train AOP Tight Legging （ブラック）"
+      ]
+    },
+    {
+      "name": "ラックス レーサー パデッド ブラ カラーブロックド / LUX RACER PADDED BRA COLORBLOCKED （セドナローズ）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33473_1_l.jpg",
+      "productNumber": "RE1759EW33473",
+      "brandItemNumber": "110781 100035442 色 セドナローズ（100035442）",
+      "season": "2023年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33473/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX RACER PADDED BRA COLORBLOCKED",
+      "relatedNames": [
+        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （セドナローズ）"
+      ]
+    },
+    {
+      "name": "ラックス レーサー パデッド ブラ カラーブロックド / LUX RACER PADDED BRA COLORBLOCKED （ブラウン）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33474_1_l.jpg",
+      "productNumber": "RE1759EW33474",
+      "brandItemNumber": "110781 100035439 色 ブラウン（100035439）",
+      "season": "2023年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33474/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX RACER PADDED BRA COLORBLOCKED",
+      "relatedNames": [
+        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （グラウト）"
+      ]
+    },
+    {
+      "name": "ラックス レーサー パデッド ブラ カラーブロックド / LUX RACER PADDED BRA COLORBLOCKED （ブラック／ベクターブルー）",
+      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EW33475_1_l.jpg",
+      "productNumber": "RE1759EW33475",
+      "brandItemNumber": "110781 100035437 色 ブラック／ベクターブルー（100035437）",
+      "season": "2023年 秋冬",
+      "brandItemFirstDigit": "1",
+      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EW33475/",
+      "brandCode": "RE1759",
+      "brandName": "REEBOK",
+      "englishKey": "LUX RACER PADDED BRA COLORBLOCKED",
+      "relatedNames": [
+        "ラックス ハイライズ タイツ / LUX HR TIGHT- C （ブラック）"
       ]
     },
     {
@@ -7907,19 +7995,6 @@
       ]
     },
     {
-      "name": "アクティブ スカイストレッチ ウーブントップ アノラック / ACTIV COLL SKYSTRETCH WOVEN ANORAK （ムーンストーン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM38882_1_l.jpg",
-      "productNumber": "RE1759EM38882",
-      "brandItemNumber": "116749 100203440 色 ムーンストーン（100203440）",
-      "season": "2024年 春夏",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759EM38882/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "ACTIV COLL SKYSTRETCH WOVEN ANORAK",
-      "relatedNames": []
-    },
-    {
       "name": "アクティブ スカイストレッチ ウーブントップ アノラック / ACTIV COLL SKYSTRETCH WOVEN ANORAK （ブルー）",
       "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759EM38883_1_l.jpg",
       "productNumber": "RE1759EM38883",
@@ -8401,24 +8476,6 @@
       "brandName": "REEBOK",
       "englishKey": "INSTAPUMP FURY 94",
       "relatedNames": []
-    },
-    {
-      "name": "INSTAPUMP FURY 94 緑黄色社会（グリーン）",
-      "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043384_1_l.jpg",
-      "productNumber": "RE1759BU043384",
-      "brandItemNumber": "170890 100287593 色 グリーン（100287593）",
-      "season": "2026年 秋冬",
-      "brandItemFirstDigit": "1",
-      "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043384/",
-      "brandCode": "RE1759",
-      "brandName": "REEBOK",
-      "englishKey": "INSTAPUMP FURY 94",
-      "relatedNames": [
-        "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ブラック）",
-        "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ホワイト）",
-        "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （ブラック）",
-        "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （チョーク）"
-      ]
     },
     {
       "name": "インスタ ポンプフューリー 94 / INSTAPUMP FURY 94 （パープル）",
@@ -23270,13 +23327,13 @@
     {
       "englishKey": "CHARGE RUN",
       "main": {
-        "name": "チャージ ラン / CHARGE RUN （ホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM043787_1_l.jpg",
-        "productNumber": "RE1759BM043787",
-        "brandItemNumber": "174684 100284325 色 ホワイト（100284325）",
+        "name": "チャージ ラン / CHARGE RUN （グレー）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM043788_1_l.jpg",
+        "productNumber": "RE1759BM043788",
+        "brandItemNumber": "174684 100284323 色 グレー（100284323）",
         "season": "2027年 春夏",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM043787/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM043788/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "CHARGE RUN",
@@ -23297,13 +23354,13 @@
           "relatedNames": []
         },
         {
-          "name": "チャージ ラン / CHARGE RUN （グレー）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM043788_1_l.jpg",
-          "productNumber": "RE1759BM043788",
-          "brandItemNumber": "174684 100284323 色 グレー（100284323）",
+          "name": "チャージ ラン / CHARGE RUN （ホワイト）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM043787_1_l.jpg",
+          "productNumber": "RE1759BM043787",
+          "brandItemNumber": "174684 100284325 色 ホワイト（100284325）",
           "season": "2027年 春夏",
           "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM043788/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM043787/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "CHARGE RUN",
@@ -23312,46 +23369,15 @@
       ]
     },
     {
-      "englishKey": "LXS COURT LXS",
-      "main": {
-        "name": "コート LXS / COURT LXS （ブラック）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW043685_1_l.jpg",
-        "productNumber": "RE1759BW043685",
-        "brandItemNumber": "170206 100278158 色 ブラック（100278158）",
-        "season": "2027年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW043685/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "LXS COURT LXS",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "コート LXS / COURT LXS （ホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW043684_1_l.jpg",
-          "productNumber": "RE1759BW043684",
-          "brandItemNumber": "170206 100278159 色 ホワイト（100278159）",
-          "season": "2027年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW043684/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "LXS COURT LXS",
-          "relatedNames": []
-        }
-      ]
-    },
-    {
       "englishKey": "ZIG DYNAMICA 7",
       "main": {
-        "name": "ジグ ダイナミカ 7 / ZIG DYNAMICA 7 （ホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043811_1_l.jpg",
-        "productNumber": "RE1759BU043811",
-        "brandItemNumber": "169892 100280193 色 ホワイト（100280193）",
+        "name": "ジグ ダイナミカ 7 / ZIG DYNAMICA 7 （グリーン）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043812_1_l.jpg",
+        "productNumber": "RE1759BU043812",
+        "brandItemNumber": "169892 100286067 色 グリーン（100286067）",
         "season": "2027年 春夏",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043811/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043812/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "ZIG DYNAMICA 7",
@@ -23372,13 +23398,13 @@
           "relatedNames": []
         },
         {
-          "name": "ジグ ダイナミカ 7 / ZIG DYNAMICA 7 （グリーン）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043812_1_l.jpg",
-          "productNumber": "RE1759BU043812",
-          "brandItemNumber": "169892 100286067 色 グリーン（100286067）",
+          "name": "ジグ ダイナミカ 7 / ZIG DYNAMICA 7 （ホワイト）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043811_1_l.jpg",
+          "productNumber": "RE1759BU043811",
+          "brandItemNumber": "169892 100280193 色 ホワイト（100280193）",
           "season": "2027年 春夏",
           "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043812/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043811/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "ZIG DYNAMICA 7",
@@ -23402,13 +23428,13 @@
     {
       "englishKey": "LXS CLEAN TRAIN LXS",
       "main": {
-        "name": "クリーン トレイン LXS / CLEAN TRAIN LXS （ホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW043882_1_l.jpg",
-        "productNumber": "RE1759BW043882",
-        "brandItemNumber": "171926 100277468 色 ホワイト（100277468）",
+        "name": "クリーン トレイン LXS / CLEAN TRAIN LXS （フットウェアホワイト）",
+        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM044053_1_l.jpg",
+        "productNumber": "RE1759BM044053",
+        "brandItemNumber": "172313 100278701 色 フットウェアホワイト（100278701）",
         "season": "2027年 春夏",
         "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW043882/",
+        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM044053/",
         "brandCode": "RE1759",
         "brandName": "REEBOK",
         "englishKey": "LXS CLEAN TRAIN LXS",
@@ -23429,13 +23455,13 @@
           "relatedNames": []
         },
         {
-          "name": "クリーン トレイン LXS / CLEAN TRAIN LXS （フットウェアホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BM044053_1_l.jpg",
-          "productNumber": "RE1759BM044053",
-          "brandItemNumber": "172313 100278701 色 フットウェアホワイト（100278701）",
+          "name": "クリーン トレイン LXS / CLEAN TRAIN LXS （ホワイト）",
+          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BW043882_1_l.jpg",
+          "productNumber": "RE1759BW043882",
+          "brandItemNumber": "171926 100277468 色 ホワイト（100277468）",
           "season": "2027年 春夏",
           "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BM044053/",
+          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BW043882/",
           "brandCode": "RE1759",
           "brandName": "REEBOK",
           "englishKey": "LXS CLEAN TRAIN LXS",
@@ -23455,40 +23481,9 @@
           "relatedNames": []
         }
       ]
-    },
-    {
-      "englishKey": "COURT CLEAN SA",
-      "main": {
-        "name": "コート クリーン / COURT CLEAN SA （ホワイト）",
-        "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043905_1_l.jpg",
-        "productNumber": "RE1759BU043905",
-        "brandItemNumber": "170189 100278182 色 ホワイト（100278182）",
-        "season": "2027年 春夏",
-        "brandItemFirstDigit": "1",
-        "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043905/",
-        "brandCode": "RE1759",
-        "brandName": "REEBOK",
-        "englishKey": "COURT CLEAN SA",
-        "relatedNames": []
-      },
-      "related": [
-        {
-          "name": "コート クリーン / COURT CLEAN SA （ホワイト）",
-          "image": "https://sc3.locondo.jp/contents/commodity_image/RE/RE1759BU043904_1_l.jpg",
-          "productNumber": "RE1759BU043904",
-          "brandItemNumber": "170189 100278183 色 ホワイト（100278183）",
-          "season": "2027年 春夏",
-          "brandItemFirstDigit": "1",
-          "url": "https://reebok.jp/commodity/SREB1055D/RE1759BU043904/",
-          "brandCode": "RE1759",
-          "brandName": "REEBOK",
-          "englishKey": "COURT CLEAN SA",
-          "relatedNames": []
-        }
-      ]
     }
   ],
-  "newCount": 5,
+  "newCount": 3,
   "displayedMainProductNumbers": [
     "RE1759BC14839",
     "RE1759BC15740",
@@ -25062,7 +25057,10 @@
     "RE1759BW043685",
     "RE1759BU043811",
     "RE1759BW043882",
-    "RE1759BU043905"
+    "RE1759BU043905",
+    "RE1759BM043788",
+    "RE1759BU043812",
+    "RE1759BM044053"
   ],
-  "scanned": 2079
+  "scanned": 2075
 }
